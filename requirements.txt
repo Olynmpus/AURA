@@ -1,0 +1,21 @@
+# Scientific computing
+numpy
+scipy
+pandas
+
+# Audio processing
+librosa
+soundfile
+
+# Machine learning
+scikit-learn
+
+# Visualisation
+matplotlib
+
+# Configuration and utilities
+PyYAML
+tqdm
+
+# Testing
+pytest
