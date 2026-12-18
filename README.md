@@ -1,0 +1,793 @@
+# Health and Wellbeing Population Simulator
+
+## Project purpose
+
+The Health and Wellbeing Population Simulator is an experimental
+research platform for modelling healthcare systems and investigating how
+system design, service availability, access conditions and policy
+decisions influence individual behaviour and health-related outcomes.
+
+The project is **not intended to simulate or forecast the Australian
+population**. Australian demographic, health and service-related data
+are used as initial reference inputs for configuring synthetic agents
+and establishing plausible starting conditions. These inputs support
+experimentation; they do not make the generated population
+representative of Australia.
+
+The central concept is a population of autonomous individual agents.
+Each agent has its own characteristics, circumstances, needs, goals,
+preferences and objectives. Agents make decisions based on their
+individual situations, available opportunities, previous experiences and
+interactions with other people and services.
+
+Agents are not simply passive recipients of healthcare services. They
+can initiate interactions, respond to other individuals, seek
+information and support, and change their behaviour in response to
+experiences. Interactions can influence subsequent decisions,
+circumstances and opportunities.
+
+The healthcare system provides the environment within which these
+individual decisions and interactions take place. Its characteristics
+can be configured and changed experimentally, including:
+
+-   Healthcare costs, funding arrangements and financial barriers.
+-   Availability and capacity of healthcare services.
+-   Geographic accessibility and travel requirements.
+-   Waiting times, eligibility requirements and service pathways.
+-   Availability of information, support and intervention opportunities.
+-   Changes in service provision, policy settings and other system
+    conditions.
+
+The primary research objective is to investigate how changes in these
+conditions influence individual agents and the wider simulated
+population over time. This includes examining how individuals respond to
+reduced access, increased costs, fewer opportunities or changes in
+available support, and how these responses may develop through
+accumulated experiences and social interactions.
+
+The initial implementation focuses on hearing healthcare. The underlying
+modelling approach is intended to be adaptable to other healthcare
+systems after appropriate configuration of system structures, service
+pathways, funding arrangements and relevant individual characteristics.
+
+The simulator is an exploratory, hypothesis-testing environment. Its
+outputs represent the behaviour of the configured model. They must not
+be interpreted as empirical predictions or validated estimates of
+real-world population outcomes.
+
+## Research and modelling principles
+
+### Autonomous individual agents
+
+Each agent represents an individual with their own characteristics,
+circumstances, needs, goals, preferences and objectives. Agents make
+decisions independently rather than following a single population-level
+behavioural rule.
+
+### Individual agency and decision-making
+
+Agents can identify and respond to needs, make decisions based on their
+circumstances, seek information and assistance, initiate or respond to
+interactions, accept or decline opportunities, and change intentions or
+behaviour as circumstances evolve.
+
+Individual behaviour should not be treated as determined by a single
+demographic or personal characteristic. Agents with similar starting
+characteristics may make different decisions and develop different
+trajectories.
+
+### Social interaction and relationships
+
+Individuals exist within social environments and interact with other
+agents, including family members, friends, community members and
+healthcare providers. Interactions can influence communication,
+perceived support, trust, relationships, decisions and subsequent
+behaviour.
+
+The broader research objective is to examine how social relationships
+and interaction networks develop and influence individual responses to
+healthcare system conditions. The extent to which network formation and
+growth are implemented should be distinguished from this longer-term
+research objective.
+
+### Healthcare system as an experimental environment
+
+The healthcare system is modelled as an environment containing services,
+resources, funding arrangements, access conditions, constraints and
+opportunities. These conditions can be varied to investigate how agents
+respond to different system configurations.
+
+Examples include comparing subsidised services with higher out-of-pocket
+costs, high service availability with constrained clinical capacity,
+metropolitan access with regional or remote access barriers, and systems
+with different levels of information or support.
+
+### Evidence and assumptions
+
+The simulator should distinguish between evidence-informed starting
+conditions, configured assumptions, model-generated interpretations and
+simulated outcomes.
+
+Reference data can inform initial distributions and system parameters.
+Using real-world data to configure a synthetic population does not make
+the resulting population representative or predictive. Assumptions
+should be identifiable and open to revision as research evidence and
+model validation improve.
+
+### Individual and population outcomes
+
+The model distinguishes individual characteristics, circumstances,
+experiences and decisions from aggregate population-level results.
+Population-level patterns emerge from the combined behaviour and
+interactions of individual agents; they do not describe every
+individual.
+
+## Initial research domain: hearing healthcare
+
+The initial implementation uses hearing healthcare as its primary
+application domain. This provides a practical environment for
+investigating relationships between individual hearing-related needs,
+communication experiences, social participation, help-seeking behaviour
+and access to healthcare services.
+
+Relevant model concepts include:
+
+-   Hearing profiles and auditory functional status.
+-   Individual circumstances and characteristics.
+-   Awareness of hearing-related needs.
+-   Communication experiences and comprehension.
+-   Help-seeking intentions and decisions.
+-   Access to assessment and support.
+-   Healthcare service capacity and delivery.
+-   Funding and financial accessibility.
+-   Social relationships and perceived support.
+-   Accumulated experiences and changes in individual state.
+
+These concepts provide an initial research framework, not a complete or
+validated representation of hearing healthcare.
+
+## Model architecture
+
+The project is organised into interconnected components:
+
+  -----------------------------------------------------------------------
+  Component                           Purpose
+  ----------------------------------- -----------------------------------
+  Population                          Generates synthetic populations and
+                                      initial individual characteristics.
+
+  Agents                              Represents autonomous individuals
+                                      with profiles, circumstances and
+                                      state.
+
+  Behaviour                           Models individual decisions and
+                                      behavioural responses.
+
+  Communication                       Represents communication events,
+                                      messages and interaction
+                                      conditions.
+
+  Experience                          Models how experiences influence
+                                      individual state and subsequent
+                                      behaviour.
+
+  Memory                              Records individual experiences and
+                                      supports retrieval of relevant
+                                      history.
+
+  Relationships                       Represents social relationships and
+                                      relationship characteristics.
+
+  Hearing support                     Models hearing-related needs,
+                                      funding, access, care journeys and
+                                      support use.
+
+  Service capacity                    Models workforce, resources,
+                                      service availability and
+                                      operational constraints.
+
+  Service delivery                    Models service demand, allocation
+                                      and delivery.
+
+  Interventions                       Supports configurable interventions
+                                      and their application within
+                                      experiments.
+
+  Country configuration               Provides reference settings for
+                                      adapting system context.
+
+  Simulation                          Coordinates events, interactions,
+                                      decisions and changes over
+                                      simulated time.
+
+  Dashboard                           Provides read-only reporting of
+                                      generated experiment results.
+  -----------------------------------------------------------------------
+
+The components are intended to support controlled experiments without
+requiring every experiment to use every component.
+
+## Agents, behaviour and interaction
+
+Agents are the primary units of the simulation. Depending on the
+configured model, an agent can contain:
+
+-   Individual profile and demographic characteristics.
+-   Hearing-related characteristics and functional status.
+-   Personality and behavioural characteristics.
+-   Individual needs, goals and circumstances.
+-   Communication preferences and capabilities.
+-   Current state and behavioural intentions.
+-   Relationships with other agents.
+-   Recorded interaction and experience history.
+
+Decision-making is handled by the behavioural components. Decisions can
+be influenced by relevant individual characteristics, current
+circumstances, available opportunities, previous experiences and
+situational conditions.
+
+Communication is modelled as an interaction rather than simply an
+exchange of text. The model distinguishes between the message intended
+by the speaker, the message available to the recipient, the recipient's
+interpretation, the recipient's comprehension and the resulting
+interaction or experience.
+
+The event-driven simulation supports interaction initiation, responses,
+clarification and communication repair. An interaction can be
+experienced differently by different participants. Each agent maintains
+its own interpretation and experience history rather than relying on a
+single shared account of an event.
+
+The memory model records individual events and supports retrieval of
+relevant historical information. Memory retrieval is intended to be
+selective and context-sensitive; older experiences are not automatically
+treated as forgotten.
+
+Experience and relationship models include state variables such as
+communication confidence, trust, perceived support, help-seeking
+intention, social participation and frustration. These are modelled
+variables, not clinically validated measurements or direct observations
+of an individual's psychological condition.
+
+## Healthcare system modelling
+
+The healthcare system provides the configurable environment in which
+agents make decisions and interact with services.
+
+Current modelling areas include:
+
+-   **Healthcare needs and support:** individual hearing-related needs,
+    service access, funding arrangements, care journeys and use of
+    support.
+-   **Service capacity:** workforce, clinical capacity, operational
+    costs, service deployment, geographic routes and planned service
+    schedules.
+-   **Service demand and delivery:** service requests, allocation
+    policies and delivery.
+-   **Funding and financial access:** funding arrangements and financial
+    conditions that can influence service accessibility.
+-   **Interventions:** configurable interventions that can be introduced
+    into experimental scenarios.
+
+These components provide a foundation for investigating how service
+availability, resource constraints and access conditions influence
+simulated individuals and healthcare delivery.
+
+## Experimental research and hypothesis testing
+
+The principal purpose of the simulator is to support controlled
+experiments. A researcher can configure baseline conditions, change
+selected system parameters and examine resulting differences in agent
+behaviour and simulated outcomes.
+
+Potential research questions include:
+
+-   How does increasing the cost of healthcare assessment affect
+    help-seeking behaviour?
+-   What happens when service capacity is reduced?
+-   How do longer travel distances or reduced geographic accessibility
+    influence service uptake?
+-   How does removing financial support affect individuals with
+    different circumstances?
+-   What happens when opportunities for assessment or intervention
+    become less available?
+-   How do social relationships influence decisions to seek healthcare?
+-   Can supportive social interactions offset some effects of reduced
+    service accessibility?
+-   How do repeated positive or negative experiences influence
+    subsequent decisions?
+-   How do changes in healthcare system conditions affect different
+    agents over time?
+-   How do individual responses combine to produce broader
+    population-level patterns?
+
+These are research questions, not established findings.
+
+A well-defined experiment should identify:
+
+1.  **Baseline conditions:** initial agent and healthcare system
+    configuration.
+2.  **Experimental conditions:** system parameters or opportunities
+    being changed.
+3.  **Individual responses:** agent decisions, interactions and state
+    changes.
+4.  **System outcomes:** service demand, access, allocation and
+    delivery.
+5.  **Longitudinal outcomes:** changes over time and accumulated
+    experiences.
+6.  **Comparative results:** differences between baseline and
+    experimental scenarios.
+
+Repeated experiments and sensitivity analysis can help identify whether
+observed patterns depend on particular parameter values or random seeds.
+
+## Country and healthcare system configuration
+
+The simulator is designed to support configurable healthcare
+environments. The initial reference configuration is Australian:
+
+-   Country profile: `config/countries/australia_reference.json`
+-   Main experiment configuration: `config/HH-EXP-001.json`
+
+The Australian profile provides initial reference information for
+configuring the model. It is explicitly a reference profile, not a
+validated or complete description of Australian hearing healthcare,
+policy, eligibility, funding or service delivery.
+
+Australian population and health data are used as reference inputs for
+synthetic starting conditions. They are not used to claim that the
+simulator represents or forecasts Australia's population.
+
+Adapting the simulator to another healthcare system would require
+appropriate configuration and evidence for healthcare funding, public
+and private service pathways, eligibility, service availability and
+workforce, geographic and transport conditions, costs, financial
+support, and relevant initial agent characteristics.
+
+The modelling approach is intended to be independent of any single
+national healthcare model. The accuracy and usefulness of another system
+configuration will depend on the quality of its data, assumptions and
+validation.
+
+## Local language model integration
+
+The simulator can optionally use a locally hosted language model through
+Ollama. The model used for current integration testing is:
+
+`qwen3:1.7b`
+
+The LLM supports language-related tasks, including:
+
+-   Generating participant messages.
+-   Interpreting messages from the recipient's perspective.
+-   Assessing communication experiences.
+
+The language model is not the authoritative simulation engine.
+Python-based simulation components remain responsible for agent
+decisions, behavioural logic, state changes, relationship changes and
+execution of the healthcare system model.
+
+LLM-generated interpretations and assessments are model-generated
+outputs. They are not independently verified observations of actual
+comprehension, emotion, intention or experience.
+
+Structured output validation helps enforce expected response formats. It
+does not guarantee that the content is factually correct or accurately
+represents an agent's experience.
+
+LLM functionality is optional. Experiments that do not require
+LLM-generated content can operate without it.
+
+### Ollama configuration
+
+The simulator communicates with the Ollama HTTP API using Python
+standard-library HTTP functionality. It does not require the Python
+`ollama` package.
+
+The default endpoint is `http://localhost:11434`. If Ollama is running
+on the Windows host and the simulator is running inside WSL, configure
+`OLLAMA_HOST` to the Windows host address reachable from WSL.
+
+For example:
+
+``` bash
+export OLLAMA_HOST="http://<windows-host-address>:11434"
+```
+
+The address can vary between WSL environments and should not be
+hard-coded into the project configuration. Confirm connectivity from WSL
+before running an LLM experiment:
+
+``` bash
+curl "$OLLAMA_HOST/api/tags"
+```
+
+The Ollama service must have the required model available. On the
+machine hosting Ollama, the model can be obtained with:
+
+``` bash
+ollama pull qwen3:1.7b
+```
+
+## Dashboard
+
+The project includes a read-only Streamlit dashboard for inspecting
+generated experiment results.
+
+Entry point: `dashboard/app.py`
+
+The dashboard uses Streamlit, Pandas and Plotly. It reads generated
+files and databases from the project's `outputs/` directory. It does not
+execute the simulation or modify agent states.
+
+The dashboard only displays results for experiments whose expected
+output files are available.
+
+## Project structure
+
+The main project areas are:
+
+``` text
+Health_and_Wellbeing_Population_Simulator/
+├── config/
+│   ├── countries/
+│   ├── interventions/
+│   ├── HH-EXP-001.json
+│   ├── population_australia_2025.json
+│   ├── population_baseline.synthetic.json
+│   └── population_usa_2025.json
+├── dashboard/
+│   ├── app.py
+│   └── data.py
+├── documentation/
+├── outputs/
+├── scripts/
+├── src/
+│   ├── agents/
+│   ├── behaviour/
+│   ├── hearing_support/
+│   ├── interventions/
+│   ├── population/
+│   ├── service_capacity/
+│   ├── service_delivery/
+│   └── simulation/
+├── tests/
+└── README.md
+```
+
+This is a high-level view. Additional modules and supporting files are
+present within these directories.
+
+## Technology
+
+  Technology     Purpose
+  -------------- -----------------------------------------------
+  Python 3.11+   Simulation and application logic
+  SQLite         Simulation and individual memory data storage
+  Streamlit      Results dashboard
+  Pandas         Dashboard data processing
+  Plotly         Interactive reporting and visualisation
+  Pytest         Automated testing
+  Ollama         Optional local language model integration
+
+The core simulation uses Python standard-library functionality and
+project-local modules. The dashboard and test suite require their
+respective packages.
+
+## Development environment: Windows and WSL2
+
+The current development workflow uses **WSL2 with a Linux Python
+environment**, while the project files are stored on the Windows
+filesystem and accessed through the WSL mount.
+
+The working repository path is:
+
+`/mnt/c/Documentum/Health_and_Wellbeing_Population_Simulator`
+
+The Python virtual environment used for development is:
+
+`.venv-linux`
+
+Run project commands from the repository root inside the WSL terminal,
+with that virtual environment activated. Do not use Windows PowerShell
+commands or Windows virtual-environment paths for the Linux environment.
+
+### Enter the project in WSL
+
+``` bash
+cd /mnt/c/Documentum/Health_and_Wellbeing_Population_Simulator
+source .venv-linux/bin/activate
+```
+
+### Check the environment
+
+``` bash
+pwd
+which python
+python --version
+```
+
+The Python executable should resolve to the project's `.venv-linux`
+environment.
+
+### Install or update development packages
+
+If setting up a fresh environment:
+
+``` bash
+python3 -m venv .venv-linux
+source .venv-linux/bin/activate
+python -m pip install --upgrade pip
+python -m pip install pytest streamlit pandas plotly
+```
+
+These are the known test and dashboard packages. If additional imports
+are introduced, their dependencies should be documented and added to a
+project dependency file.
+
+### Run the dashboard from WSL
+
+``` bash
+streamlit run dashboard/app.py
+```
+
+Streamlit will print a local URL. Open that URL in the Windows browser.
+
+### Run the test suite from WSL
+
+``` bash
+PYTHONPATH=. pytest -q
+```
+
+### Compile project modules
+
+``` bash
+python -m compileall -q src dashboard tests scripts
+```
+
+### Check the Git diff
+
+``` bash
+git diff --check
+git status --short
+```
+
+The repository is on the Windows-mounted filesystem. For this reason,
+file access and some filesystem operations may be slower than when a
+repository is stored entirely inside the WSL Linux filesystem. Keep the
+current location unless there is a deliberate decision to migrate it;
+such a move is not required to run the project.
+
+## Installation and setup
+
+The commands below assume the WSL development environment described
+above.
+
+### 1. Clone the repository
+
+``` bash
+git clone https://github.com/Olynmpus/Health_and_Wellbeing_Population_Simulator.git
+cd Health_and_Wellbeing_Population_Simulator
+```
+
+### 2. Create and activate the virtual environment
+
+``` bash
+python3 -m venv .venv-linux
+source .venv-linux/bin/activate
+```
+
+### 3. Install the known packages
+
+``` bash
+python -m pip install --upgrade pip
+python -m pip install pytest streamlit pandas plotly
+```
+
+### 4. Verify the environment
+
+``` bash
+python --version
+python -m pytest --version
+streamlit --version
+```
+
+## Running the simulation and experiments
+
+### Longitudinal demonstration
+
+Run the illustrative longitudinal demonstration:
+
+``` bash
+python -m src.simulation.longitudinal_demo
+```
+
+The default database output is:
+
+`outputs/HH-EXP-001-longitudinal-demo-v2.db`
+
+When autonomous interaction is enabled, a separate database is created:
+
+`outputs/HH-EXP-001-longitudinal-demo-v2_autonomous.db`
+
+The demonstration refuses to overwrite existing database files. If a
+target file already exists, choose a different output path in the script
+or move the existing file before running it.
+
+This is an illustrative scenario, not a population-level healthcare
+forecast.
+
+### Experiment scripts
+
+The `scripts/` directory contains separate experiment runners,
+including:
+
+  ---------------------------------------------------------------------------------
+  Script                                        Experimental focus
+  --------------------------------------------- -----------------------------------
+  `run_closed_loop_experiment.py`               Closed-loop agent interaction and
+                                                behavioural responses
+
+  `run_accumulated_experience_experiment.py`    Effects of accumulated experiences
+
+  `run_experience_feedback_experiment.py`       Experience feedback and subsequent
+                                                state changes
+
+  `run_factor_sensitivity_experiment.py`        Sensitivity to selected decision
+                                                factors
+
+  `run_personality_decision_experiment.py`      Personality and decision-making
+
+  `run_personality_interaction_experiment.py`   Interactions between personality
+                                                and circumstances
+
+  `run_personality_sensitivity_experiment.py`   Sensitivity to personality
+                                                characteristics
+
+  `run_longitudinal_experience_experiment.py`   Longitudinal experience modelling
+
+  `run_llm_longitudinal_experiment.py`          Longitudinal experiments involving
+                                                LLM functionality
+
+  `run_llm_in_loop_smoke_test.py`               Real LLM integration smoke test
+
+  `export_dashboard_population.py`              Export of population data for
+                                                dashboard reporting
+  ---------------------------------------------------------------------------------
+
+Individual scripts may have their own configuration and output
+requirements. Inspect the relevant script before running it,
+particularly where it creates database or output files.
+
+## Testing and verification
+
+Run the complete test suite from the repository root:
+
+``` bash
+PYTHONPATH=. pytest -q
+```
+
+Compile the source, dashboard, tests and scripts:
+
+``` bash
+python -m compileall -q src dashboard tests scripts
+```
+
+Check changes for whitespace errors:
+
+``` bash
+git diff --check
+```
+
+Automated tests verify implemented functionality and expected behaviour
+under configured test conditions. Passing tests do not establish
+empirical validity of the model or its assumptions.
+
+### Real LLM integration smoke test
+
+Run:
+
+``` bash
+python scripts/run_llm_in_loop_smoke_test.py
+```
+
+This test requires an accessible Ollama service and the `qwen3:1.7b`
+model to be available to that service. When Ollama is hosted on Windows
+and the simulator runs in WSL, `OLLAMA_HOST` must point to the Windows
+host endpoint reachable from WSL.
+
+The smoke test exercises message generation, recipient interpretation
+and communication experience assessment. Successful structured responses
+demonstrate that the integration is functioning; they do not establish
+that the language model's interpretations or assessments are factually
+correct.
+
+## Research limitations and interpretation
+
+The simulator is an evolving research platform. Its outputs must be
+interpreted in the context of its assumptions, model structure and
+experimental configuration.
+
+Important limitations include:
+
+-   Synthetic agents are not real people or statistically representative
+    individuals.
+-   Australian reference data does not make the generated population a
+    representation or forecast of Australia.
+-   Configured probabilities and behavioural relationships require
+    further evidence and calibration.
+-   Simulated decisions are model outputs, not direct estimates of
+    actual human behaviour.
+-   LLM-generated interpretations and assessments are not independently
+    verified observations.
+-   Modelled state variables should not be interpreted as clinical
+    measurements.
+-   Social relationships and interaction patterns depend on the current
+    implementation and configured opportunities.
+-   Results from controlled experiments may depend on selected
+    parameters, scenarios and random seeds.
+
+The purpose of experimentation is to identify possible mechanisms,
+relationships, sensitivities and hypotheses that warrant further
+investigation.
+
+Empirical calibration, independent evaluation and validation against
+relevant real-world evidence are necessary before making claims about
+predictive performance or real-world healthcare outcomes.
+
+## Development status
+
+The project has progressed beyond initial population generation into an
+integrated experimental simulation framework.
+
+Implemented foundations include:
+
+-   Synthetic population generation and configurable reference profiles.
+-   Individual agents with profiles, characteristics and state.
+-   Individual memory and experience recording.
+-   Social relationships and relationship state.
+-   Event-driven communication and interaction.
+-   Behavioural decision modelling.
+-   Communication interpretation and experience assessment.
+-   Individual state and relationship updates.
+-   Hearing support needs, funding and access modelling.
+-   Healthcare service capacity, demand, allocation and delivery
+    components.
+-   Configurable interventions.
+-   Controlled behavioural and sensitivity experiments.
+-   Optional local LLM integration.
+-   Automated tests and a read-only results dashboard.
+
+Further development and research work includes:
+
+-   Refinement of autonomous agent behaviour and individual
+    goal-directed activity.
+-   More complete modelling of social network formation and development.
+-   Improved selective retrieval and use of individual context and
+    memory.
+-   Additional healthcare system configurations and policy scenarios.
+-   Evidence-based calibration of behavioural and system parameters.
+-   More comprehensive longitudinal and population-level analysis.
+-   Independent evaluation and validation of model assumptions and
+    outputs.
+
+The long-term objective is to establish a flexible experimental platform
+capable of investigating how healthcare system structures and changing
+conditions influence individual behaviour, social interaction, access to
+care and longer-term outcomes.
+
+## Project philosophy
+
+The healthcare system is not treated as a static service that
+individuals simply enter and use.
+
+It is an environment that creates constraints, opportunities, incentives
+and barriers. Individuals respond to that environment according to their
+own needs, circumstances, objectives, experiences and relationships.
+
+The behaviour of the overall system emerges from the interactions
+between these individuals and the healthcare environment.
+
+**The central research question is not simply how a healthcare system
+delivers services, but how people independently respond, adapt and
+interact when the conditions of that system change.**
