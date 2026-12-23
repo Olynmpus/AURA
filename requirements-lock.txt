@@ -1,5 +1,5 @@
 # Editable install with no version control (aura-auditory-representation==0.1.0)
--e /home/jorge/projects/AURA
+-e .
 certifi==2026.11.20
 cffi==2.1.1
 charset-normalizer==3.5.3
