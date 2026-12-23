@@ -1,0 +1,2698 @@
+[
+  {
+    "input": {
+      "signal_id": "E1_F0_100",
+      "experiment": "Experiment 1",
+      "condition": "Fundamental frequency",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_f0_hz": 100
+      }
+    },
+    "features": {
+      "f0_mean_hz": 100.45350260003154,
+      "f0_mean_hz_per_channel": [
+        100.45350260003154
+      ],
+      "f0_median_hz": 100.38358948592551,
+      "f0_median_hz_per_channel": [
+        100.38358948592551
+      ],
+      "f0_std_hz": 0.1701074085536655,
+      "f0_std_hz_per_channel": [
+        0.1701074085536655
+      ],
+      "f0_range_hz": 0.9242769059576261,
+      "f0_range_hz_per_channel": [
+        0.9242769059576261
+      ],
+      "hnr_db": 24.734545655045412,
+      "hnr_db_per_channel": [
+        24.734545655045412
+      ],
+      "harmonic_amplitudes": [
+        2150.793925512178,
+        3.538254230391544e-05,
+        3.5761369365117143e-06,
+        9.385078264599853e-07,
+        3.641788552523634e-07
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2150.793925512178,
+          3.538254230391544e-05,
+          3.5761369365117143e-06,
+          9.385078264599853e-07,
+          3.641788552523634e-07
+        ]
+      ],
+      "h1_h2_db": 155.67619533275445,
+      "h1_h2_db_per_channel": [
+        155.67619533275445
+      ],
+      "spectral_tilt_db_per_octave": -82.08062006796357,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -82.08062006796357
+      ],
+      "cpp": 0.027481810649526855,
+      "cpp_per_channel": [
+        0.027481810649526855
+      ],
+      "jitter_local": 0.0,
+      "jitter_local_per_channel": [
+        0.0
+      ],
+      "shimmer_local": 7.07577549227045e-05,
+      "shimmer_local_per_channel": [
+        7.07577549227045e-05
+      ],
+      "praat_hnr_db": 34.060355740811175,
+      "praat_hnr_db_per_channel": [
+        34.060355740811175
+      ],
+      "praat_jitter_local": 1.0148722376463018e-16,
+      "praat_jitter_local_per_channel": [
+        1.0148722376463018e-16
+      ],
+      "praat_shimmer_local": 4.8981896123090086e-15,
+      "praat_shimmer_local_per_channel": [
+        4.8981896123090086e-15
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E1_F0_150",
+      "experiment": "Experiment 1",
+      "condition": "Fundamental frequency",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_f0_hz": 150
+      }
+    },
+    "features": {
+      "f0_mean_hz": 150.44415432798763,
+      "f0_mean_hz_per_channel": [
+        150.44415432798763
+      ],
+      "f0_median_hz": 150.37369108073918,
+      "f0_median_hz_per_channel": [
+        150.37369108073918
+      ],
+      "f0_std_hz": 0.19157823606195107,
+      "f0_std_hz_per_channel": [
+        0.19157823606195107
+      ],
+      "f0_range_hz": 1.514850912358213,
+      "f0_range_hz_per_channel": [
+        1.514850912358213
+      ],
+      "hnr_db": 26.16112005190612,
+      "hnr_db_per_channel": [
+        26.16112005190612
+      ],
+      "harmonic_amplitudes": [
+        2399.9499999384116,
+        2.5878080333840644e-07,
+        5.040663098977578e-08,
+        1.8613330773085325e-08,
+        8.968006818871046e-09
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2399.9499999384116,
+          2.5878080333840644e-07,
+          5.040663098977578e-08,
+          1.8613330773085325e-08,
+          8.968006818871046e-09
+        ]
+      ],
+      "h1_h2_db": 199.345402741676,
+      "h1_h2_db_per_channel": [
+        199.345402741676
+      ],
+      "spectral_tilt_db_per_octave": -95.13231352997134,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -95.13231352997134
+      ],
+      "cpp": 0.0200092804078792,
+      "cpp_per_channel": [
+        0.0200092804078792
+      ],
+      "jitter_local": 0.006257114274532403,
+      "jitter_local_per_channel": [
+        0.006257114274532403
+      ],
+      "shimmer_local": 0.00018974583534818551,
+      "shimmer_local_per_channel": [
+        0.00018974583534818551
+      ],
+      "praat_hnr_db": 31.96802013134963,
+      "praat_hnr_db_per_channel": [
+        31.96802013134963
+      ],
+      "praat_jitter_local": 1.176913295183816e-07,
+      "praat_jitter_local_per_channel": [
+        1.176913295183816e-07
+      ],
+      "praat_shimmer_local": 6.876649434089043e-09,
+      "praat_shimmer_local_per_channel": [
+        6.876649434089043e-09
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E1_F0_200",
+      "experiment": "Experiment 1",
+      "condition": "Fundamental frequency",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_f0_hz": 200
+      }
+    },
+    "features": {
+      "f0_mean_hz": 200.43840327201053,
+      "f0_mean_hz_per_channel": [
+        200.43840327201053
+      ],
+      "f0_median_hz": 200.38413935314094,
+      "f0_median_hz_per_channel": [
+        200.38413935314094
+      ],
+      "f0_std_hz": 0.15984266420539855,
+      "f0_std_hz_per_channel": [
+        0.15984266420539855
+      ],
+      "f0_range_hz": 0.9328674208819336,
+      "f0_range_hz_per_channel": [
+        0.9328674208819336
+      ],
+      "hnr_db": 27.774268223892726,
+      "hnr_db_per_channel": [
+        27.774268223892726
+      ],
+      "harmonic_amplitudes": [
+        2399.949999965419,
+        1.461532644147153e-07,
+        2.8446161051937927e-08,
+        1.0506401887138735e-08,
+        5.064623452726148e-09
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2399.949999965419,
+          1.461532644147153e-07,
+          2.8446161051937927e-08,
+          1.0506401887138735e-08,
+          5.064623452726148e-09
+        ]
+      ],
+      "h1_h2_db": 204.30787347596026,
+      "h1_h2_db_per_channel": [
+        204.30787347596026
+      ],
+      "spectral_tilt_db_per_octave": -97.17249356047998,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -97.17249356047998
+      ],
+      "cpp": 0.02214401157402001,
+      "cpp_per_channel": [
+        0.02214401157402001
+      ],
+      "jitter_local": 0.0,
+      "jitter_local_per_channel": [
+        0.0
+      ],
+      "shimmer_local": 2.1239974938552698e-05,
+      "shimmer_local_per_channel": [
+        2.1239974938552698e-05
+      ],
+      "praat_hnr_db": 41.9272080604356,
+      "praat_hnr_db_per_channel": [
+        41.9272080604356
+      ],
+      "praat_jitter_local": 4.80565287263852e-17,
+      "praat_jitter_local_per_channel": [
+        4.80565287263852e-17
+      ],
+      "praat_shimmer_local": 9.724471875617811e-15,
+      "praat_shimmer_local_per_channel": [
+        9.724471875617811e-15
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E1_F0_250",
+      "experiment": "Experiment 1",
+      "condition": "Fundamental frequency",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_f0_hz": 250
+      }
+    },
+    "features": {
+      "f0_mean_hz": 250.23729952334983,
+      "f0_mean_hz_per_channel": [
+        250.23729952334983
+      ],
+      "f0_median_hz": 250.2315983744598,
+      "f0_median_hz_per_channel": [
+        250.2315983744598
+      ],
+      "f0_std_hz": 0.04969560271949681,
+      "f0_std_hz_per_channel": [
+        0.04969560271949681
+      ],
+      "f0_range_hz": 0.5896306811911529,
+      "f0_range_hz_per_channel": [
+        0.5896306811911529
+      ],
+      "hnr_db": 28.744818176994784,
+      "hnr_db_per_channel": [
+        28.744818176994784
+      ],
+      "harmonic_amplitudes": [
+        2399.94999997792,
+        9.406718345344553e-08,
+        1.827732940854217e-08,
+        6.7581863002595964e-09,
+        3.259010269720918e-09
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2399.94999997792,
+          9.406718345344553e-08,
+          1.827732940854217e-08,
+          6.7581863002595964e-09,
+          3.259010269720918e-09
+        ]
+      ],
+      "h1_h2_db": 208.1352810635433,
+      "h1_h2_db_per_channel": [
+        208.1352810635433
+      ],
+      "spectral_tilt_db_per_octave": -98.747236623105,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -98.747236623105
+      ],
+      "cpp": 0.026715778137407376,
+      "cpp_per_channel": [
+        0.026715778137407376
+      ],
+      "jitter_local": 0.0,
+      "jitter_local_per_channel": [
+        0.0
+      ],
+      "shimmer_local": 7.022466724629328e-06,
+      "shimmer_local_per_channel": [
+        7.022466724629328e-06
+      ],
+      "praat_hnr_db": 50.89922412178971,
+      "praat_hnr_db_per_channel": [
+        50.89922412178971
+      ],
+      "praat_jitter_local": 1.5450978328538347e-16,
+      "praat_jitter_local_per_channel": [
+        1.5450978328538347e-16
+      ],
+      "praat_shimmer_local": 9.777750350553173e-15,
+      "praat_shimmer_local_per_channel": [
+        9.777750350553173e-15
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E1_HARMONIC_A",
+      "experiment": "Experiment 1",
+      "condition": "Harmonic structure",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_f0_hz": 150.0,
+        "harmonic_amplitudes": [
+          1.0,
+          0.8,
+          0.6,
+          0.4,
+          0.2
+        ]
+      }
+    },
+    "features": {
+      "f0_mean_hz": 150.05720460869546,
+      "f0_mean_hz_per_channel": [
+        150.05720460869546
+      ],
+      "f0_median_hz": 150.04845062424144,
+      "f0_median_hz_per_channel": [
+        150.04845062424144
+      ],
+      "f0_std_hz": 0.017555732274963272,
+      "f0_std_hz_per_channel": [
+        0.017555732274963272
+      ],
+      "f0_range_hz": 0.1837334403272166,
+      "f0_range_hz_per_channel": [
+        0.1837334403272166
+      ],
+      "hnr_db": 25.033981542354915,
+      "hnr_db_per_channel": [
+        25.033981542354915
+      ],
+      "harmonic_amplitudes": [
+        2399.95000015052,
+        1919.9600003759138,
+        1439.9700003402352,
+        959.9800002538757,
+        479.9900001582973
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2399.95000015052,
+          1919.9600003759138,
+          1439.9700003402352,
+          959.9800002538757,
+          479.9900001582973
+        ]
+      ],
+      "h1_h2_db": 1.9382002590052574,
+      "h1_h2_db_per_channel": [
+        1.9382002590052574
+      ],
+      "spectral_tilt_db_per_octave": -5.423438172539782,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -5.423438172539782
+      ],
+      "cpp": 0.10654274420483834,
+      "cpp_per_channel": [
+        0.10654274420483834
+      ],
+      "jitter_local": 0.006257114274532403,
+      "jitter_local_per_channel": [
+        0.006257114274532403
+      ],
+      "shimmer_local": 0.0002944139683229033,
+      "shimmer_local_per_channel": [
+        0.0002944139683229033
+      ],
+      "praat_hnr_db": 37.881120972806976,
+      "praat_hnr_db_per_channel": [
+        37.881120972806976
+      ],
+      "praat_jitter_local": 2.711384639320054e-09,
+      "praat_jitter_local_per_channel": [
+        2.711384639320054e-09
+      ],
+      "praat_shimmer_local": 6.445516582121295e-07,
+      "praat_shimmer_local_per_channel": [
+        6.445516582121295e-07
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E1_HARMONIC_B",
+      "experiment": "Experiment 1",
+      "condition": "Harmonic structure",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_f0_hz": 150.0,
+        "harmonic_amplitudes": [
+          1.0,
+          0.5,
+          0.25,
+          0.125,
+          0.063
+        ]
+      }
+    },
+    "features": {
+      "f0_mean_hz": 150.16553296832566,
+      "f0_mean_hz_per_channel": [
+        150.16553296832566
+      ],
+      "f0_median_hz": 150.10835078824152,
+      "f0_median_hz_per_channel": [
+        150.10835078824152
+      ],
+      "f0_std_hz": 0.08321976389518117,
+      "f0_std_hz_per_channel": [
+        0.08321976389518117
+      ],
+      "f0_range_hz": 0.6473254233979446,
+      "f0_range_hz_per_channel": [
+        0.6473254233979446
+      ],
+      "hnr_db": 25.768145104014554,
+      "hnr_db_per_channel": [
+        25.768145104014554
+      ],
+      "harmonic_amplitudes": [
+        2399.9500000624657,
+        1199.9750002793762,
+        599.9875001970247,
+        299.9937501203656,
+        151.19685006457698
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2399.9500000624657,
+          1199.9750002793762,
+          599.9875001970247,
+          299.9937501203656,
+          151.19685006457698
+        ]
+      ],
+      "h1_h2_db": 6.020599911483464,
+      "h1_h2_db_per_channel": [
+        6.020599911483464
+      ],
+      "spectral_tilt_db_per_octave": -10.08625234219592,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -10.08625234219592
+      ],
+      "cpp": 0.10499691412075443,
+      "cpp_per_channel": [
+        0.10499691412075443
+      ],
+      "jitter_local": 0.006235771752043017,
+      "jitter_local_per_channel": [
+        0.006235771752043017
+      ],
+      "shimmer_local": 0.00030479617573945806,
+      "shimmer_local_per_channel": [
+        0.00030479617573945806
+      ],
+      "praat_hnr_db": 40.6923395871883,
+      "praat_hnr_db_per_channel": [
+        40.6923395871883
+      ],
+      "praat_jitter_local": 5.762767389868664e-08,
+      "praat_jitter_local_per_channel": [
+        5.762767389868664e-08
+      ],
+      "praat_shimmer_local": 3.4790902147273804e-06,
+      "praat_shimmer_local_per_channel": [
+        3.4790902147273804e-06
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E1_HARMONIC_C",
+      "experiment": "Experiment 1",
+      "condition": "Harmonic structure",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_f0_hz": 150.0,
+        "harmonic_amplitudes": [
+          1.0,
+          0.2,
+          0.1,
+          0.05,
+          0.025
+        ]
+      }
+    },
+    "features": {
+      "f0_mean_hz": 150.33490217952692,
+      "f0_mean_hz_per_channel": [
+        150.33490217952692
+      ],
+      "f0_median_hz": 150.2429363861588,
+      "f0_median_hz_per_channel": [
+        150.2429363861588
+      ],
+      "f0_std_hz": 0.1626486767279984,
+      "f0_std_hz_per_channel": [
+        0.1626486767279984
+      ],
+      "f0_range_hz": 1.2573972425797137,
+      "f0_range_hz_per_channel": [
+        1.2573972425797137
+      ],
+      "hnr_db": 26.0787448082092,
+      "hnr_db_per_channel": [
+        26.0787448082092
+      ],
+      "harmonic_amplitudes": [
+        2399.949999988032,
+        479.9900002434397,
+        239.99500010657718,
+        119.99750005863284,
+        59.9987500309753
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2399.949999988032,
+          479.9900002434397,
+          239.99500010657718,
+          119.99750005863284,
+          59.9987500309753
+        ]
+      ],
+      "h1_h2_db": 13.97940008227178,
+      "h1_h2_db_per_channel": [
+        13.97940008227178
+      ],
+      "spectral_tilt_db_per_octave": -13.375306052374869,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -13.375306052374869
+      ],
+      "cpp": 0.1023395282125526,
+      "cpp_per_channel": [
+        0.1023395282125526
+      ],
+      "jitter_local": 0.006235771752043017,
+      "jitter_local_per_channel": [
+        0.006235771752043017
+      ],
+      "shimmer_local": 0.0002860865586879748,
+      "shimmer_local_per_channel": [
+        0.0002860865586879748
+      ],
+      "praat_hnr_db": 32.36745832302735,
+      "praat_hnr_db_per_channel": [
+        32.36745832302735
+      ],
+      "praat_jitter_local": 1.0762587599400966e-06,
+      "praat_jitter_local_per_channel": [
+        1.0762587599400966e-06
+      ],
+      "praat_shimmer_local": 1.9008204797486773e-06,
+      "praat_shimmer_local_per_channel": [
+        1.9008204797486773e-06
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E1_NOISE_CLEAN",
+      "experiment": "Experiment 1",
+      "condition": "Noise contamination",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_snr_db": null
+      }
+    },
+    "features": {
+      "f0_mean_hz": 150.05720460869546,
+      "f0_mean_hz_per_channel": [
+        150.05720460869546
+      ],
+      "f0_median_hz": 150.04845062424144,
+      "f0_median_hz_per_channel": [
+        150.04845062424144
+      ],
+      "f0_std_hz": 0.017555732274963272,
+      "f0_std_hz_per_channel": [
+        0.017555732274963272
+      ],
+      "f0_range_hz": 0.1837334403272166,
+      "f0_range_hz_per_channel": [
+        0.1837334403272166
+      ],
+      "hnr_db": 25.033981542354915,
+      "hnr_db_per_channel": [
+        25.033981542354915
+      ],
+      "harmonic_amplitudes": [
+        2399.95000015052,
+        1919.9600003759138,
+        1439.9700003402352,
+        959.9800002538757,
+        479.9900001582973
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2399.95000015052,
+          1919.9600003759138,
+          1439.9700003402352,
+          959.9800002538757,
+          479.9900001582973
+        ]
+      ],
+      "h1_h2_db": 1.9382002590052574,
+      "h1_h2_db_per_channel": [
+        1.9382002590052574
+      ],
+      "spectral_tilt_db_per_octave": -5.423438172539782,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -5.423438172539782
+      ],
+      "cpp": 0.10654274420483834,
+      "cpp_per_channel": [
+        0.10654274420483834
+      ],
+      "jitter_local": 0.006257114274532403,
+      "jitter_local_per_channel": [
+        0.006257114274532403
+      ],
+      "shimmer_local": 0.0002944139683229033,
+      "shimmer_local_per_channel": [
+        0.0002944139683229033
+      ],
+      "praat_hnr_db": 37.881120972806976,
+      "praat_hnr_db_per_channel": [
+        37.881120972806976
+      ],
+      "praat_jitter_local": 2.711384639320054e-09,
+      "praat_jitter_local_per_channel": [
+        2.711384639320054e-09
+      ],
+      "praat_shimmer_local": 6.445516582121295e-07,
+      "praat_shimmer_local_per_channel": [
+        6.445516582121295e-07
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E1_NOISE_20DB",
+      "experiment": "Experiment 1",
+      "condition": "Noise contamination",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_snr_db": 20
+      },
+      "measured_snr_db": 19.999999999999996
+    },
+    "features": {
+      "f0_mean_hz": 150.07698964845412,
+      "f0_mean_hz_per_channel": [
+        150.07698964845412
+      ],
+      "f0_median_hz": 150.07346349255175,
+      "f0_median_hz_per_channel": [
+        150.07346349255175
+      ],
+      "f0_std_hz": 0.04735143014974175,
+      "f0_std_hz_per_channel": [
+        0.04735143014974175
+      ],
+      "f0_range_hz": 0.22078488988935874,
+      "f0_range_hz_per_channel": [
+        0.22078488988935874
+      ],
+      "hnr_db": 18.778293161929444,
+      "hnr_db_per_channel": [
+        18.778293161929444
+      ],
+      "harmonic_amplitudes": [
+        2396.5460962678994,
+        1919.7832477585491,
+        1444.5003573645495,
+        962.1497750400489,
+        482.01802015203083
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2396.5460962678994,
+          1919.7832477585491,
+          1444.5003573645495,
+          962.1497750400489,
+          482.01802015203083
+        ]
+      ],
+      "h1_h2_db": 1.9266717834840907,
+      "h1_h2_db_per_channel": [
+        1.9266717834840907
+      ],
+      "spectral_tilt_db_per_octave": -5.40277896465648,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -5.40277896465648
+      ],
+      "cpp": 0.011699071670437265,
+      "cpp_per_channel": [
+        0.011699071670437265
+      ],
+      "jitter_local": 0.0062995353882580474,
+      "jitter_local_per_channel": [
+        0.0062995353882580474
+      ],
+      "shimmer_local": 0.012695948149088962,
+      "shimmer_local_per_channel": [
+        0.012695948149088962
+      ],
+      "praat_hnr_db": 20.03841302350565,
+      "praat_hnr_db_per_channel": [
+        20.03841302350565
+      ],
+      "praat_jitter_local": 0.0015782291550946604,
+      "praat_jitter_local_per_channel": [
+        0.0015782291550946604
+      ],
+      "praat_shimmer_local": 0.01603514025041852,
+      "praat_shimmer_local_per_channel": [
+        0.01603514025041852
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E1_NOISE_10DB",
+      "experiment": "Experiment 1",
+      "condition": "Noise contamination",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_snr_db": 10
+      },
+      "measured_snr_db": 9.999999999999998
+    },
+    "features": {
+      "f0_mean_hz": 150.17937991925064,
+      "f0_mean_hz_per_channel": [
+        150.17937991925064
+      ],
+      "f0_median_hz": 150.21730024384777,
+      "f0_median_hz_per_channel": [
+        150.21730024384777
+      ],
+      "f0_std_hz": 0.2684001596947259,
+      "f0_std_hz_per_channel": [
+        0.2684001596947259
+      ],
+      "f0_range_hz": 1.2281881396626204,
+      "f0_range_hz_per_channel": [
+        1.2281881396626204
+      ],
+      "hnr_db": 9.828408820776882,
+      "hnr_db_per_channel": [
+        9.828408820776882
+      ],
+      "harmonic_amplitudes": [
+        2394.9105885341337,
+        1935.569821796886,
+        1437.796310619787,
+        951.8030319476762,
+        472.37389303206896
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2394.9105885341337,
+          1935.569821796886,
+          1437.796310619787,
+          951.8030319476762,
+          472.37389303206896
+        ]
+      ],
+      "h1_h2_db": 1.849609237730019,
+      "h1_h2_db_per_channel": [
+        1.849609237730019
+      ],
+      "spectral_tilt_db_per_octave": -5.477240276917636,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -5.477240276917636
+      ],
+      "cpp": 0.012033459700623346,
+      "cpp_per_channel": [
+        0.012033459700623346
+      ],
+      "jitter_local": 0.011920332956905798,
+      "jitter_local_per_channel": [
+        0.011920332956905798
+      ],
+      "shimmer_local": 0.03677500490206053,
+      "shimmer_local_per_channel": [
+        0.03677500490206053
+      ],
+      "praat_hnr_db": 10.07268827460342,
+      "praat_hnr_db_per_channel": [
+        10.07268827460342
+      ],
+      "praat_jitter_local": 0.006783988957232927,
+      "praat_jitter_local_per_channel": [
+        0.006783988957232927
+      ],
+      "praat_shimmer_local": 0.04707851574085122,
+      "praat_shimmer_local_per_channel": [
+        0.04707851574085122
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E1_NOISE_5DB",
+      "experiment": "Experiment 1",
+      "condition": "Noise contamination",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_snr_db": 5
+      },
+      "measured_snr_db": 4.999999999999999
+    },
+    "features": {
+      "f0_mean_hz": 150.3658852686247,
+      "f0_mean_hz_per_channel": [
+        150.3658852686247
+      ],
+      "f0_median_hz": 150.37259904182588,
+      "f0_median_hz_per_channel": [
+        150.37259904182588
+      ],
+      "f0_std_hz": 0.7357475628332825,
+      "f0_std_hz_per_channel": [
+        0.7357475628332825
+      ],
+      "f0_range_hz": 3.414853486488454,
+      "f0_range_hz_per_channel": [
+        3.414853486488454
+      ],
+      "hnr_db": 4.947432967812261,
+      "hnr_db_per_channel": [
+        4.947432967812261
+      ],
+      "harmonic_amplitudes": [
+        2139.990140578964,
+        1857.4455314645502,
+        1382.0370227665285,
+        876.2549972132213,
+        471.01000206770317
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2139.990140578964,
+          1857.4455314645502,
+          1382.0370227665285,
+          876.2549972132213,
+          471.01000206770317
+        ]
+      ],
+      "h1_h2_db": 1.2299137056025087,
+      "h1_h2_db_per_channel": [
+        1.2299137056025087
+      ],
+      "spectral_tilt_db_per_octave": -5.195031961566096,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -5.195031961566096
+      ],
+      "cpp": 0.009356051793721232,
+      "cpp_per_channel": [
+        0.009356051793721232
+      ],
+      "jitter_local": 0.021890325199467705,
+      "jitter_local_per_channel": [
+        0.021890325199467705
+      ],
+      "shimmer_local": 0.06339273605652722,
+      "shimmer_local_per_channel": [
+        0.06339273605652722
+      ],
+      "praat_hnr_db": 5.178446840185879,
+      "praat_hnr_db_per_channel": [
+        5.178446840185879
+      ],
+      "praat_jitter_local": 0.012511059131858446,
+      "praat_jitter_local_per_channel": [
+        0.012511059131858446
+      ],
+      "praat_shimmer_local": 0.08955846835171177,
+      "praat_shimmer_local_per_channel": [
+        0.08955846835171177
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E1_NOISE_0DB",
+      "experiment": "Experiment 1",
+      "condition": "Noise contamination",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_snr_db": 0
+      },
+      "measured_snr_db": 0.0
+    },
+    "features": {
+      "f0_mean_hz": null,
+      "f0_mean_hz_per_channel": [
+        null
+      ],
+      "f0_median_hz": null,
+      "f0_median_hz_per_channel": [
+        null
+      ],
+      "f0_std_hz": null,
+      "f0_std_hz_per_channel": [
+        null
+      ],
+      "f0_range_hz": null,
+      "f0_range_hz_per_channel": [
+        null
+      ],
+      "hnr_db": null,
+      "hnr_db_per_channel": [
+        null
+      ],
+      "harmonic_amplitudes": null,
+      "harmonic_amplitudes_per_channel": [
+        null
+      ],
+      "h1_h2_db": null,
+      "h1_h2_db_per_channel": [
+        null
+      ],
+      "spectral_tilt_db_per_octave": null,
+      "spectral_tilt_db_per_octave_per_channel": [
+        null
+      ],
+      "cpp": null,
+      "cpp_per_channel": [
+        null
+      ],
+      "jitter_local": null,
+      "jitter_local_per_channel": [
+        null
+      ],
+      "shimmer_local": null,
+      "shimmer_local_per_channel": [
+        null
+      ],
+      "praat_hnr_db": null,
+      "praat_hnr_db_per_channel": [
+        null
+      ],
+      "praat_jitter_local": null,
+      "praat_jitter_local_per_channel": [
+        null
+      ],
+      "praat_shimmer_local": null,
+      "praat_shimmer_local_per_channel": [
+        null
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 0,
+        "region_count": 0,
+        "voiced_duration_seconds": 0.0,
+        "regions": []
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E2_BASELINE",
+      "experiment": "Experiment 2",
+      "condition": "Stable periodic signal",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_f0_hz": 150.0
+      },
+      "target_jitter_cv": 0.0,
+      "actual_jitter_cv": 0.0,
+      "target_shimmer_cv": 0.0,
+      "actual_shimmer_cv": 0.0,
+      "cycle_count": 450
+    },
+    "features": {
+      "f0_mean_hz": 150.44415432798823,
+      "f0_mean_hz_per_channel": [
+        150.44415432798823
+      ],
+      "f0_median_hz": 150.37369108073935,
+      "f0_median_hz_per_channel": [
+        150.37369108073935
+      ],
+      "f0_std_hz": 0.19157823606189817,
+      "f0_std_hz_per_channel": [
+        0.19157823606189817
+      ],
+      "f0_range_hz": 1.5148509123599183,
+      "f0_range_hz_per_channel": [
+        1.5148509123599183
+      ],
+      "hnr_db": 26.161120051905122,
+      "hnr_db_per_channel": [
+        26.161120051905122
+      ],
+      "harmonic_amplitudes": [
+        2399.949999938409,
+        2.5878151012756694e-07,
+        5.0406880787277206e-08,
+        1.8612822523254824e-08,
+        8.968143297998447e-09
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2399.949999938409,
+          2.5878151012756694e-07,
+          5.0406880787277206e-08,
+          1.8612822523254824e-08,
+          8.968143297998447e-09
+        ]
+      ],
+      "h1_h2_db": 199.3453790185706,
+      "h1_h2_db_per_channel": [
+        199.3453790185706
+      ],
+      "spectral_tilt_db_per_octave": -95.13232027544437,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -95.13232027544437
+      ],
+      "cpp": 0.020002062554274048,
+      "cpp_per_channel": [
+        0.020002062554274048
+      ],
+      "jitter_local": 0.006257114274532403,
+      "jitter_local_per_channel": [
+        0.006257114274532403
+      ],
+      "shimmer_local": 0.0001897458353872649,
+      "shimmer_local_per_channel": [
+        0.0001897458353872649
+      ],
+      "praat_hnr_db": 31.96802013134873,
+      "praat_hnr_db_per_channel": [
+        31.96802013134873
+      ],
+      "praat_jitter_local": 1.1769131891195873e-07,
+      "praat_jitter_local_per_channel": [
+        1.1769131891195873e-07
+      ],
+      "praat_shimmer_local": 6.876649835303958e-09,
+      "praat_shimmer_local_per_channel": [
+        6.876649835303958e-09
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E2_JITTER_0.005",
+      "experiment": "Experiment 2",
+      "condition": "Period perturbation",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_jitter_cv": 0.005
+      },
+      "target_jitter_cv": 0.005,
+      "actual_jitter_cv": 0.004992241929517366,
+      "target_shimmer_cv": 0.0,
+      "actual_shimmer_cv": 0.0,
+      "cycle_count": 450
+    },
+    "features": {
+      "f0_mean_hz": 150.44905949766945,
+      "f0_mean_hz_per_channel": [
+        150.44905949766945
+      ],
+      "f0_median_hz": 150.41329728392708,
+      "f0_median_hz_per_channel": [
+        150.41329728392708
+      ],
+      "f0_std_hz": 0.34071515844261085,
+      "f0_std_hz_per_channel": [
+        0.34071515844261085
+      ],
+      "f0_range_hz": 2.7362029738070532,
+      "f0_range_hz_per_channel": [
+        2.7362029738070532
+      ],
+      "hnr_db": 25.57100327791858,
+      "hnr_db_per_channel": [
+        25.57100327791858
+      ],
+      "harmonic_amplitudes": [
+        2389.413630306367,
+        0.13691349294694538,
+        0.05665026143353493,
+        0.03553676230132684,
+        0.025614773254670674
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2389.413630306367,
+          0.13691349294694538,
+          0.05665026143353493,
+          0.03553676230132684,
+          0.025614773254670674
+        ]
+      ],
+      "h1_h2_db": 84.8369017285207,
+      "h1_h2_db_per_channel": [
+        84.8369017285207
+      ],
+      "spectral_tilt_db_per_octave": -41.54534197467601,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -41.54534197467601
+      ],
+      "cpp": 0.02265687723504885,
+      "cpp_per_channel": [
+        0.02265687723504885
+      ],
+      "jitter_local": 0.005938830240040968,
+      "jitter_local_per_channel": [
+        0.005938830240040968
+      ],
+      "shimmer_local": 0.0021676005963930677,
+      "shimmer_local_per_channel": [
+        0.0021676005963930677
+      ],
+      "praat_hnr_db": 35.74292818082024,
+      "praat_hnr_db_per_channel": [
+        35.74292818082024
+      ],
+      "praat_jitter_local": 0.0035684752662621198,
+      "praat_jitter_local_per_channel": [
+        0.0035684752662621198
+      ],
+      "praat_shimmer_local": 0.000504789882819674,
+      "praat_shimmer_local_per_channel": [
+        0.000504789882819674
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E2_JITTER_0.010",
+      "experiment": "Experiment 2",
+      "condition": "Period perturbation",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_jitter_cv": 0.01
+      },
+      "target_jitter_cv": 0.01,
+      "actual_jitter_cv": 0.010339004829119258,
+      "target_shimmer_cv": 0.0,
+      "actual_shimmer_cv": 0.0,
+      "cycle_count": 450
+    },
+    "features": {
+      "f0_mean_hz": 150.45528192322638,
+      "f0_mean_hz_per_channel": [
+        150.45528192322638
+      ],
+      "f0_median_hz": 150.5310166543343,
+      "f0_median_hz_per_channel": [
+        150.5310166543343
+      ],
+      "f0_std_hz": 0.5473535692417443,
+      "f0_std_hz_per_channel": [
+        0.5473535692417443
+      ],
+      "f0_range_hz": 2.9355197592866773,
+      "f0_range_hz_per_channel": [
+        2.9355197592866773
+      ],
+      "hnr_db": 24.04069303289088,
+      "hnr_db_per_channel": [
+        24.04069303289088
+      ],
+      "harmonic_amplitudes": [
+        2261.7935582191762,
+        0.4715114082024588,
+        0.15257001275133444,
+        0.0890739856204765,
+        0.057154992836519584
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2261.7935582191762,
+          0.4715114082024588,
+          0.15257001275133444,
+          0.0890739856204765,
+          0.057154992836519584
+        ]
+      ],
+      "h1_h2_db": 73.61921515773454,
+      "h1_h2_db_per_channel": [
+        73.61921515773454
+      ],
+      "spectral_tilt_db_per_octave": -38.62825540622693,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -38.62825540622693
+      ],
+      "cpp": 0.023966590900874187,
+      "cpp_per_channel": [
+        0.023966590900874187
+      ],
+      "jitter_local": 0.007784603854777285,
+      "jitter_local_per_channel": [
+        0.007784603854777285
+      ],
+      "shimmer_local": 0.004275982192984219,
+      "shimmer_local_per_channel": [
+        0.004275982192984219
+      ],
+      "praat_hnr_db": 33.713174294943265,
+      "praat_hnr_db_per_channel": [
+        33.713174294943265
+      ],
+      "praat_jitter_local": 0.007008900595805739,
+      "praat_jitter_local_per_channel": [
+        0.007008900595805739
+      ],
+      "praat_shimmer_local": 0.0010564335448148673,
+      "praat_shimmer_local_per_channel": [
+        0.0010564335448148673
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E2_JITTER_0.020",
+      "experiment": "Experiment 2",
+      "condition": "Period perturbation",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_jitter_cv": 0.02
+      },
+      "target_jitter_cv": 0.02,
+      "actual_jitter_cv": 0.020031040837565593,
+      "target_shimmer_cv": 0.0,
+      "actual_shimmer_cv": 0.0,
+      "cycle_count": 450
+    },
+    "features": {
+      "f0_mean_hz": 150.46463705242422,
+      "f0_mean_hz_per_channel": [
+        150.46463705242422
+      ],
+      "f0_median_hz": 150.54100819578682,
+      "f0_median_hz_per_channel": [
+        150.54100819578682
+      ],
+      "f0_std_hz": 0.9689199005824519,
+      "f0_std_hz_per_channel": [
+        0.9689199005824519
+      ],
+      "f0_range_hz": 5.152807085465042,
+      "f0_range_hz_per_channel": [
+        5.152807085465042
+      ],
+      "hnr_db": 21.088901870936972,
+      "hnr_db_per_channel": [
+        21.088901870936972
+      ],
+      "harmonic_amplitudes": [
+        2034.4795242367834,
+        1.1100512407412442,
+        0.3541872503815456,
+        0.23448857225600372,
+        0.16495238732881556
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2034.4795242367834,
+          1.1100512407412442,
+          0.3541872503815456,
+          0.23448857225600372,
+          0.16495238732881556
+        ]
+      ],
+      "h1_h2_db": 65.26220593445757,
+      "h1_h2_db_per_channel": [
+        65.26220593445757
+      ],
+      "spectral_tilt_db_per_octave": -34.52895174019419,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -34.52895174019419
+      ],
+      "cpp": 0.024575663709785,
+      "cpp_per_channel": [
+        0.024575663709785
+      ],
+      "jitter_local": 0.013428840206096701,
+      "jitter_local_per_channel": [
+        0.013428840206096701
+      ],
+      "shimmer_local": 0.00934741508499027,
+      "shimmer_local_per_channel": [
+        0.00934741508499027
+      ],
+      "praat_hnr_db": 24.337203930917564,
+      "praat_hnr_db_per_channel": [
+        24.337203930917564
+      ],
+      "praat_jitter_local": 0.013554725670002328,
+      "praat_jitter_local_per_channel": [
+        0.013554725670002328
+      ],
+      "praat_shimmer_local": 0.002201012797212415,
+      "praat_shimmer_local_per_channel": [
+        0.002201012797212415
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E2_SHIMMER_0.02",
+      "experiment": "Experiment 2",
+      "condition": "Amplitude perturbation",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_shimmer_cv": 0.02
+      },
+      "target_jitter_cv": 0.0,
+      "actual_jitter_cv": 0.0,
+      "target_shimmer_cv": 0.02,
+      "actual_shimmer_cv": 0.021465361800588088,
+      "cycle_count": 450
+    },
+    "features": {
+      "f0_mean_hz": 150.44531856138818,
+      "f0_mean_hz_per_channel": [
+        150.44531856138818
+      ],
+      "f0_median_hz": 150.3810112164222,
+      "f0_median_hz_per_channel": [
+        150.3810112164222
+      ],
+      "f0_std_hz": 0.19065845371923854,
+      "f0_std_hz_per_channel": [
+        0.19065845371923854
+      ],
+      "f0_range_hz": 1.5396757393582732,
+      "f0_range_hz_per_channel": [
+        1.5396757393582732
+      ],
+      "hnr_db": 25.743137734265705,
+      "hnr_db_per_channel": [
+        25.743137734265705
+      ],
+      "harmonic_amplitudes": [
+        2401.3798390440816,
+        0.02917103058980419,
+        0.008330290370033109,
+        0.003254234756578501,
+        0.0016142771988218625
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2401.3798390440816,
+          0.02917103058980419,
+          0.008330290370033109,
+          0.003254234756578501,
+          0.0016142771988218625
+        ]
+      ],
+      "h1_h2_db": 98.31018174967859,
+      "h1_h2_db_per_channel": [
+        98.31018174967859
+      ],
+      "spectral_tilt_db_per_octave": -51.58456883589632,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -51.58456883589632
+      ],
+      "cpp": 0.050976976986851545,
+      "cpp_per_channel": [
+        0.050976976986851545
+      ],
+      "jitter_local": 0.006257114274532403,
+      "jitter_local_per_channel": [
+        0.006257114274532403
+      ],
+      "shimmer_local": 0.012225127079292328,
+      "shimmer_local_per_channel": [
+        0.012225127079292328
+      ],
+      "praat_hnr_db": 33.88155744638948,
+      "praat_hnr_db_per_channel": [
+        33.88155744638948
+      ],
+      "praat_jitter_local": 0.000560447844915713,
+      "praat_jitter_local_per_channel": [
+        0.000560447844915713
+      ],
+      "praat_shimmer_local": 0.015813084922282707,
+      "praat_shimmer_local_per_channel": [
+        0.015813084922282707
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E2_SHIMMER_0.05",
+      "experiment": "Experiment 2",
+      "condition": "Amplitude perturbation",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_shimmer_cv": 0.05
+      },
+      "target_jitter_cv": 0.0,
+      "actual_jitter_cv": 0.0,
+      "target_shimmer_cv": 0.05,
+      "actual_shimmer_cv": 0.0469696095926833,
+      "cycle_count": 450
+    },
+    "features": {
+      "f0_mean_hz": 150.45161565741046,
+      "f0_mean_hz_per_channel": [
+        150.45161565741046
+      ],
+      "f0_median_hz": 150.386302811933,
+      "f0_median_hz_per_channel": [
+        150.386302811933
+      ],
+      "f0_std_hz": 0.1952961654395532,
+      "f0_std_hz_per_channel": [
+        0.1952961654395532
+      ],
+      "f0_range_hz": 1.5147296247136524,
+      "f0_range_hz_per_channel": [
+        1.5147296247136524
+      ],
+      "hnr_db": 24.67277018230236,
+      "hnr_db_per_channel": [
+        24.67277018230236
+      ],
+      "harmonic_amplitudes": [
+        2407.0923061888643,
+        0.037220770171966164,
+        0.007605474595609845,
+        0.002964779962298157,
+        0.00279630963378505
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2407.0923061888643,
+          0.037220770171966164,
+          0.007605474595609845,
+          0.002964779962298157,
+          0.00279630963378505
+        ]
+      ],
+      "h1_h2_db": 96.21414778868811,
+      "h1_h2_db_per_channel": [
+        96.21414778868811
+      ],
+      "spectral_tilt_db_per_octave": -50.69498434276199,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -50.69498434276199
+      ],
+      "cpp": 0.053281586356301855,
+      "cpp_per_channel": [
+        0.053281586356301855
+      ],
+      "jitter_local": 0.00685086488404726,
+      "jitter_local_per_channel": [
+        0.00685086488404726
+      ],
+      "shimmer_local": 0.02775781811505944,
+      "shimmer_local_per_channel": [
+        0.02775781811505944
+      ],
+      "praat_hnr_db": 37.92501681000605,
+      "praat_hnr_db_per_channel": [
+        37.92501681000605
+      ],
+      "praat_jitter_local": 0.0011977097841234568,
+      "praat_jitter_local_per_channel": [
+        0.0011977097841234568
+      ],
+      "praat_shimmer_local": 0.034882263401182376,
+      "praat_shimmer_local_per_channel": [
+        0.034882263401182376
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E2_SHIMMER_0.10",
+      "experiment": "Experiment 2",
+      "condition": "Amplitude perturbation",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_shimmer_cv": 0.1
+      },
+      "target_jitter_cv": 0.0,
+      "actual_jitter_cv": 0.0,
+      "target_shimmer_cv": 0.1,
+      "actual_shimmer_cv": 0.09821146607108526,
+      "cycle_count": 450
+    },
+    "features": {
+      "f0_mean_hz": 150.48035154271508,
+      "f0_mean_hz_per_channel": [
+        150.48035154271508
+      ],
+      "f0_median_hz": 150.4469794727521,
+      "f0_median_hz_per_channel": [
+        150.4469794727521
+      ],
+      "f0_std_hz": 0.20039678622410803,
+      "f0_std_hz_per_channel": [
+        0.20039678622410803
+      ],
+      "f0_range_hz": 1.4990229014294982,
+      "f0_range_hz_per_channel": [
+        1.4990229014294982
+      ],
+      "hnr_db": 21.5776168120567,
+      "hnr_db_per_channel": [
+        21.5776168120567
+      ],
+      "harmonic_amplitudes": [
+        2404.179968924946,
+        0.09656715688143004,
+        0.020917140089825013,
+        0.008163009738827396,
+        0.004045699315222041
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2404.179968924946,
+          0.09656715688143004,
+          0.020917140089825013,
+          0.008163009738827396,
+          0.004045699315222041
+        ]
+      ],
+      "h1_h2_db": 87.92275058483546,
+      "h1_h2_db_per_channel": [
+        87.92275058483546
+      ],
+      "spectral_tilt_db_per_octave": -48.58194756369009,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -48.58194756369009
+      ],
+      "cpp": 0.04756590644649401,
+      "cpp_per_channel": [
+        0.04756590644649401
+      ],
+      "jitter_local": 0.008929644439247937,
+      "jitter_local_per_channel": [
+        0.008929644439247937
+      ],
+      "shimmer_local": 0.0565772504395136,
+      "shimmer_local_per_channel": [
+        0.0565772504395136
+      ],
+      "praat_hnr_db": 25.54241800994693,
+      "praat_hnr_db_per_channel": [
+        25.54241800994693
+      ],
+      "praat_jitter_local": 0.0025656966750569055,
+      "praat_jitter_local_per_channel": [
+        0.0025656966750569055
+      ],
+      "praat_shimmer_local": 0.07564807251284417,
+      "praat_shimmer_local_per_channel": [
+        0.07564807251284417
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E2_COMBINED",
+      "experiment": "Experiment 2",
+      "condition": "Combined perturbation",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_jitter_cv": 0.01,
+        "target_shimmer_cv": 0.05
+      },
+      "target_jitter_cv": 0.01,
+      "actual_jitter_cv": 0.010010481730619447,
+      "target_shimmer_cv": 0.05,
+      "actual_shimmer_cv": 0.050937990388844626,
+      "cycle_count": 450
+    },
+    "features": {
+      "f0_mean_hz": 150.4643932795378,
+      "f0_mean_hz_per_channel": [
+        150.4643932795378
+      ],
+      "f0_median_hz": 150.47037683669657,
+      "f0_median_hz_per_channel": [
+        150.47037683669657
+      ],
+      "f0_std_hz": 0.6217850305427278,
+      "f0_std_hz_per_channel": [
+        0.6217850305427278
+      ],
+      "f0_range_hz": 3.7701743438147446,
+      "f0_range_hz_per_channel": [
+        3.7701743438147446
+      ],
+      "hnr_db": 22.995406258749725,
+      "hnr_db_per_channel": [
+        22.995406258749725
+      ],
+      "harmonic_amplitudes": [
+        2307.069633261384,
+        0.43856038224665,
+        0.16973417554276052,
+        0.10501873356706423,
+        0.07284304449803995
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2307.069633261384,
+          0.43856038224665,
+          0.16973417554276052,
+          0.10501873356706423,
+          0.07284304449803995
+        ]
+      ],
+      "h1_h2_db": 74.42062612225786,
+      "h1_h2_db_per_channel": [
+        74.42062612225786
+      ],
+      "spectral_tilt_db_per_octave": -37.719104410017394,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -37.719104410017394
+      ],
+      "cpp": 0.052421999812570765,
+      "cpp_per_channel": [
+        0.052421999812570765
+      ],
+      "jitter_local": 0.008547673524058965,
+      "jitter_local_per_channel": [
+        0.008547673524058965
+      ],
+      "shimmer_local": 0.028669641190371246,
+      "shimmer_local_per_channel": [
+        0.028669641190371246
+      ],
+      "praat_hnr_db": 29.93535595227606,
+      "praat_hnr_db_per_channel": [
+        29.93535595227606
+      ],
+      "praat_jitter_local": 0.006934542633675631,
+      "praat_jitter_local_per_channel": [
+        0.006934542633675631
+      ],
+      "praat_shimmer_local": 0.03785416789627083,
+      "praat_shimmer_local_per_channel": [
+        0.03785416789627083
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E2_AMPLITUDE_1.0",
+      "experiment": "Experiment 2",
+      "condition": "Recording amplitude",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "amplitude_scale": 1.0
+      }
+    },
+    "features": {
+      "f0_mean_hz": 150.44415432798823,
+      "f0_mean_hz_per_channel": [
+        150.44415432798823
+      ],
+      "f0_median_hz": 150.37369108073935,
+      "f0_median_hz_per_channel": [
+        150.37369108073935
+      ],
+      "f0_std_hz": 0.19157823606189817,
+      "f0_std_hz_per_channel": [
+        0.19157823606189817
+      ],
+      "f0_range_hz": 1.5148509123599183,
+      "f0_range_hz_per_channel": [
+        1.5148509123599183
+      ],
+      "hnr_db": 26.161120051905122,
+      "hnr_db_per_channel": [
+        26.161120051905122
+      ],
+      "harmonic_amplitudes": [
+        2399.949999938409,
+        2.5878151012756694e-07,
+        5.0406880787277206e-08,
+        1.8612822523254824e-08,
+        8.968143297998447e-09
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2399.949999938409,
+          2.5878151012756694e-07,
+          5.0406880787277206e-08,
+          1.8612822523254824e-08,
+          8.968143297998447e-09
+        ]
+      ],
+      "h1_h2_db": 199.3453790185706,
+      "h1_h2_db_per_channel": [
+        199.3453790185706
+      ],
+      "spectral_tilt_db_per_octave": -95.13232027544437,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -95.13232027544437
+      ],
+      "cpp": 0.020002062554274048,
+      "cpp_per_channel": [
+        0.020002062554274048
+      ],
+      "jitter_local": 0.006257114274532403,
+      "jitter_local_per_channel": [
+        0.006257114274532403
+      ],
+      "shimmer_local": 0.0001897458353872649,
+      "shimmer_local_per_channel": [
+        0.0001897458353872649
+      ],
+      "praat_hnr_db": 31.96802013134873,
+      "praat_hnr_db_per_channel": [
+        31.96802013134873
+      ],
+      "praat_jitter_local": 1.1769131891195873e-07,
+      "praat_jitter_local_per_channel": [
+        1.1769131891195873e-07
+      ],
+      "praat_shimmer_local": 6.876649835303958e-09,
+      "praat_shimmer_local_per_channel": [
+        6.876649835303958e-09
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E2_AMPLITUDE_0.1",
+      "experiment": "Experiment 2",
+      "condition": "Recording amplitude",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "amplitude_scale": 0.1
+      }
+    },
+    "features": {
+      "f0_mean_hz": 150.44415432798823,
+      "f0_mean_hz_per_channel": [
+        150.44415432798823
+      ],
+      "f0_median_hz": 150.37369108073932,
+      "f0_median_hz_per_channel": [
+        150.37369108073932
+      ],
+      "f0_std_hz": 0.1915782360618854,
+      "f0_std_hz_per_channel": [
+        0.1915782360618854
+      ],
+      "f0_range_hz": 1.5148509123597478,
+      "f0_range_hz_per_channel": [
+        1.5148509123597478
+      ],
+      "hnr_db": 26.161120051904923,
+      "hnr_db_per_channel": [
+        26.161120051904923
+      ],
+      "harmonic_amplitudes": [
+        239.99499999384093,
+        2.587815098099713e-08,
+        5.040687997995398e-09,
+        1.8612821439498052e-09,
+        8.968146041822144e-10
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          239.99499999384093,
+          2.587815098099713e-08,
+          5.040687997995398e-09,
+          1.8612821439498052e-09,
+          8.968146041822144e-10
+        ]
+      ],
+      "h1_h2_db": 199.34537902923057,
+      "h1_h2_db_per_channel": [
+        199.34537902923057
+      ],
+      "spectral_tilt_db_per_octave": -95.13231963235027,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -95.13231963235027
+      ],
+      "cpp": 0.01979607386775657,
+      "cpp_per_channel": [
+        0.01979607386775657
+      ],
+      "jitter_local": 0.006257114274532403,
+      "jitter_local_per_channel": [
+        0.006257114274532403
+      ],
+      "shimmer_local": 0.00018974583538542369,
+      "shimmer_local_per_channel": [
+        0.00018974583538542369
+      ],
+      "praat_hnr_db": 31.96802013134884,
+      "praat_hnr_db_per_channel": [
+        31.96802013134884
+      ],
+      "praat_jitter_local": 1.1769131934915575e-07,
+      "praat_jitter_local_per_channel": [
+        1.1769131934915575e-07
+      ],
+      "praat_shimmer_local": 6.876649815176675e-09,
+      "praat_shimmer_local_per_channel": [
+        6.876649815176675e-09
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E2_AMPLITUDE_0.01",
+      "experiment": "Experiment 2",
+      "condition": "Recording amplitude",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "amplitude_scale": 0.01
+      }
+    },
+    "features": {
+      "f0_mean_hz": 150.4441543279882,
+      "f0_mean_hz_per_channel": [
+        150.4441543279882
+      ],
+      "f0_median_hz": 150.3736910807392,
+      "f0_median_hz_per_channel": [
+        150.3736910807392
+      ],
+      "f0_std_hz": 0.19157823606189706,
+      "f0_std_hz_per_channel": [
+        0.19157823606189706
+      ],
+      "f0_range_hz": 1.514850912359833,
+      "f0_range_hz_per_channel": [
+        1.514850912359833
+      ],
+      "hnr_db": 26.161120051904522,
+      "hnr_db_per_channel": [
+        26.161120051904522
+      ],
+      "harmonic_amplitudes": [
+        23.99949999938409,
+        2.5878151030962135e-09,
+        5.040687969040952e-10,
+        1.8612818540308164e-10,
+        8.968141902879986e-11
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          23.99949999938409,
+          2.5878151030962135e-09,
+          5.040687969040952e-10,
+          1.8612818540308164e-10,
+          8.968141902879986e-11
+        ]
+      ],
+      "h1_h2_db": 199.34537901246006,
+      "h1_h2_db_per_channel": [
+        199.34537901246006
+      ],
+      "spectral_tilt_db_per_octave": -112.66794372773803,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -112.66794372773803
+      ],
+      "cpp": 0.02014208290180245,
+      "cpp_per_channel": [
+        0.02014208290180245
+      ],
+      "jitter_local": 0.006257114274532403,
+      "jitter_local_per_channel": [
+        0.006257114274532403
+      ],
+      "shimmer_local": 0.00018974583538511837,
+      "shimmer_local_per_channel": [
+        0.00018974583538511837
+      ],
+      "praat_hnr_db": 31.968020131348695,
+      "praat_hnr_db_per_channel": [
+        31.968020131348695
+      ],
+      "praat_jitter_local": 1.1769131902799763e-07,
+      "praat_jitter_local_per_channel": [
+        1.1769131902799763e-07
+      ],
+      "praat_shimmer_local": 6.876649832850425e-09,
+      "praat_shimmer_local_per_channel": [
+        6.876649832850425e-09
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E2_SHORT",
+      "experiment": "Experiment 2",
+      "condition": "Short recording",
+      "sample_rate": 16000,
+      "sample_count": 800,
+      "duration_seconds": 0.05,
+      "shape": [
+        800
+      ],
+      "parameters": {
+        "duration_seconds": 0.05
+      }
+    },
+    "features": {
+      "f0_mean_hz": 150.87715711577607,
+      "f0_mean_hz_per_channel": [
+        150.87715711577607
+      ],
+      "f0_median_hz": 150.75464710309836,
+      "f0_median_hz_per_channel": [
+        150.75464710309836
+      ],
+      "f0_std_hz": 0.5797509224605897,
+      "f0_std_hz_per_channel": [
+        0.5797509224605897
+      ],
+      "f0_range_hz": 1.449704252722654,
+      "f0_range_hz_per_channel": [
+        1.449704252722654
+      ],
+      "hnr_db": null,
+      "hnr_db_per_channel": [
+        null
+      ],
+      "harmonic_amplitudes": null,
+      "harmonic_amplitudes_per_channel": [
+        null
+      ],
+      "h1_h2_db": null,
+      "h1_h2_db_per_channel": [
+        null
+      ],
+      "spectral_tilt_db_per_octave": null,
+      "spectral_tilt_db_per_octave_per_channel": [
+        null
+      ],
+      "cpp": null,
+      "cpp_per_channel": [
+        null
+      ],
+      "jitter_local": null,
+      "jitter_local_per_channel": [
+        null
+      ],
+      "shimmer_local": null,
+      "shimmer_local_per_channel": [
+        null
+      ],
+      "praat_hnr_db": null,
+      "praat_hnr_db_per_channel": [
+        null
+      ],
+      "praat_jitter_local": null,
+      "praat_jitter_local_per_channel": [
+        null
+      ],
+      "praat_shimmer_local": null,
+      "praat_shimmer_local_per_channel": [
+        null
+      ],
+      "channel_count": 1,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 4,
+        "region_count": 1,
+        "voiced_duration_seconds": 0.05,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 800,
+            "duration_seconds": 0.05,
+            "start_frame": 0,
+            "end_frame": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "signal_id": "E2_STEREO",
+      "experiment": "Experiment 2",
+      "condition": "Stereo recording",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        2,
+        48000
+      ],
+      "parameters": {
+        "channel_1_f0_hz": 150,
+        "channel_2_f0_hz": 200
+      }
+    },
+    "features": {
+      "f0_mean_hz": 175.44127879999908,
+      "f0_mean_hz_per_channel": [
+        150.44415432798763,
+        200.43840327201053
+      ],
+      "f0_median_hz": 175.37891521694007,
+      "f0_median_hz_per_channel": [
+        150.37369108073918,
+        200.38413935314094
+      ],
+      "f0_std_hz": 0.1757104501336748,
+      "f0_std_hz_per_channel": [
+        0.19157823606195107,
+        0.15984266420539855
+      ],
+      "f0_range_hz": 1.2238591666200733,
+      "f0_range_hz_per_channel": [
+        1.514850912358213,
+        0.9328674208819336
+      ],
+      "hnr_db": 26.96769413789942,
+      "hnr_db_per_channel": [
+        26.16112005190612,
+        27.774268223892726
+      ],
+      "harmonic_amplitudes": [
+        2399.9499999519153,
+        2.0246703387656086e-07,
+        3.9426396020856855e-08,
+        1.455986633011203e-08,
+        7.016315135798597e-09
+      ],
+      "harmonic_amplitudes_per_channel": [
+        [
+          2399.9499999384116,
+          2.5878080333840644e-07,
+          5.040663098977578e-08,
+          1.8613330773085325e-08,
+          8.968006818871046e-09
+        ],
+        [
+          2399.949999965419,
+          1.461532644147153e-07,
+          2.8446161051937927e-08,
+          1.0506401887138735e-08,
+          5.064623452726148e-09
+        ]
+      ],
+      "h1_h2_db": 201.82663810881814,
+      "h1_h2_db_per_channel": [
+        199.345402741676,
+        204.30787347596026
+      ],
+      "spectral_tilt_db_per_octave": -96.15240354522567,
+      "spectral_tilt_db_per_octave_per_channel": [
+        -95.13231352997134,
+        -97.17249356047998
+      ],
+      "cpp": 0.021076645990949605,
+      "cpp_per_channel": [
+        0.0200092804078792,
+        0.02214401157402001
+      ],
+      "jitter_local": 0.0031285571372662016,
+      "jitter_local_per_channel": [
+        0.006257114274532403,
+        0.0
+      ],
+      "shimmer_local": 0.00010549290514336911,
+      "shimmer_local_per_channel": [
+        0.00018974583534818551,
+        2.1239974938552698e-05
+      ],
+      "praat_hnr_db": 36.94761409589262,
+      "praat_hnr_db_per_channel": [
+        31.96802013134963,
+        41.9272080604356
+      ],
+      "praat_jitter_local": 5.884566478321907e-08,
+      "praat_jitter_local_per_channel": [
+        1.176913295183816e-07,
+        4.80565287263852e-17
+      ],
+      "praat_shimmer_local": 3.4383295792804594e-09,
+      "praat_shimmer_local_per_channel": [
+        6.876649434089043e-09,
+        9.724471875617811e-15
+      ],
+      "channel_count": 2,
+      "sample_rate": 16000
+    },
+    "voicing": [
+      {
+        "channel": 1,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      },
+      {
+        "channel": 2,
+        "voiced_frame_count": 188,
+        "region_count": 1,
+        "voiced_duration_seconds": 3.0,
+        "regions": [
+          {
+            "start_sample": 0,
+            "end_sample": 48000,
+            "duration_seconds": 3.0,
+            "start_frame": 0,
+            "end_frame": 187
+          }
+        ]
+      }
+    ]
+  }
+]

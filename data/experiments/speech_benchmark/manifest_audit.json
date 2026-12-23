@@ -1,0 +1,20 @@
+{
+  "dataset": "LibriSpeech dev-clean-2",
+  "dataset_root": "/mnt/c/Documentum/AURA/data/raw/librispeech/LibriSpeech/dev-clean-2",
+  "sample_rate": 16000,
+  "minimum_duration_seconds": 1.0,
+  "seed": 20261223,
+  "requested_speakers": 3,
+  "requested_utterances_per_speaker": 3,
+  "selected_speakers": [
+    "3752",
+    "6295",
+    "84"
+  ],
+  "selected_recordings": 9,
+  "eligible_speakers": 26,
+  "transcript_files_found": 38,
+  "rejected_recordings": 0,
+  "rejection_reasons": [],
+  "manifest_file": "speech_manifest.csv"
+}

@@ -1,0 +1,24 @@
+{
+  "benchmark": "AURA speech metrics pilot",
+  "timestamp_utc": "2026-12-23T13:00:23.685211+00:00",
+  "manifest": "data/experiments/speech_benchmark/speech_manifest.csv",
+  "sample_rate": 16000,
+  "noise_types": [
+    "white",
+    "pink"
+  ],
+  "snr_levels_db": [
+    20,
+    0
+  ],
+  "replicates": 1,
+  "base_seed": 20261223,
+  "planned_evaluations": 36,
+  "completed_evaluations": 36,
+  "successful_evaluations": 36,
+  "failed_evaluations": 0,
+  "elapsed_seconds": 24.943,
+  "mean_seconds_per_evaluation": 0.693,
+  "failures": [],
+  "results_file": "pilot_results.csv"
+}

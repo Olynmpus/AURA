@@ -1,0 +1,17 @@
+{
+  "title": "AURA Voice Quality Features: Initial Technical Verification Using Controlled Synthetic Signals",
+  "signal_count": 25,
+  "sample_rate": 16000,
+  "random_seed": 20261223,
+  "figure_files": [
+    "fig01_f0_estimation.png",
+    "fig02_harmonic_profiles.png",
+    "fig03_h1h2_spectral_tilt.png",
+    "fig04_hnr_cpp_noise.png",
+    "fig05_jitter_response.png",
+    "fig06_shimmer_response.png",
+    "fig07_amplitude_scaling.png",
+    "fig08_stereo_channels.png",
+    "fig09_cross_sensitivity.png"
+  ]
+}

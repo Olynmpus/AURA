@@ -51,3 +51,11 @@ outputs/day02/*
 *.log
 .ipynb_checkpoints/
 .DS_Store
+
+# Additional local environments and backup files
+.venv-metrics/
+*.bak
+
+# Duplicate SNR stimulus archive (identical to canonical archive)
+research/voice_quality_verification/results/snr_sensitivity_cpps/snr_sensitivity_stimuli.npz
+research/voice_quality_verification/results/snr_sensitivity_cpps/snr_sensitivity_stimuli.npz

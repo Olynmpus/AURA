@@ -1,0 +1,15 @@
+{
+  "experiment": "AURA controlled SNR sensitivity",
+  "extraction_timestamp_utc": "2026-12-23T07:54:20.485406+00:00",
+  "stimulus_count": 141,
+  "sample_rate_hz": [
+    16000
+  ],
+  "replicates_per_condition": 10,
+  "feature_extractor": "extract_voice_quality_features",
+  "voicing_detector": "detect_voiced_regions",
+  "outputs": [
+    "snr_sensitivity_results.csv",
+    "snr_sensitivity_detailed_results.json"
+  ]
+}

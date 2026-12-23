@@ -1,0 +1,428 @@
+{
+  "project": "AURA Voice Quality Features",
+  "purpose": "Initial synthetic technical verification",
+  "sample_rate": 16000,
+  "standard_duration_seconds": 3.0,
+  "random_seed": 20261223,
+  "signal_count": 25,
+  "experiments": [
+    {
+      "signal_id": "E1_F0_100",
+      "experiment": "Experiment 1",
+      "condition": "Fundamental frequency",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_f0_hz": 100
+      }
+    },
+    {
+      "signal_id": "E1_F0_150",
+      "experiment": "Experiment 1",
+      "condition": "Fundamental frequency",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_f0_hz": 150
+      }
+    },
+    {
+      "signal_id": "E1_F0_200",
+      "experiment": "Experiment 1",
+      "condition": "Fundamental frequency",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_f0_hz": 200
+      }
+    },
+    {
+      "signal_id": "E1_F0_250",
+      "experiment": "Experiment 1",
+      "condition": "Fundamental frequency",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_f0_hz": 250
+      }
+    },
+    {
+      "signal_id": "E1_HARMONIC_A",
+      "experiment": "Experiment 1",
+      "condition": "Harmonic structure",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_f0_hz": 150.0,
+        "harmonic_amplitudes": [
+          1.0,
+          0.8,
+          0.6,
+          0.4,
+          0.2
+        ]
+      }
+    },
+    {
+      "signal_id": "E1_HARMONIC_B",
+      "experiment": "Experiment 1",
+      "condition": "Harmonic structure",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_f0_hz": 150.0,
+        "harmonic_amplitudes": [
+          1.0,
+          0.5,
+          0.25,
+          0.125,
+          0.063
+        ]
+      }
+    },
+    {
+      "signal_id": "E1_HARMONIC_C",
+      "experiment": "Experiment 1",
+      "condition": "Harmonic structure",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_f0_hz": 150.0,
+        "harmonic_amplitudes": [
+          1.0,
+          0.2,
+          0.1,
+          0.05,
+          0.025
+        ]
+      }
+    },
+    {
+      "signal_id": "E1_NOISE_CLEAN",
+      "experiment": "Experiment 1",
+      "condition": "Noise contamination",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_snr_db": null
+      }
+    },
+    {
+      "signal_id": "E1_NOISE_20DB",
+      "experiment": "Experiment 1",
+      "condition": "Noise contamination",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_snr_db": 20
+      },
+      "measured_snr_db": 19.999999999999996
+    },
+    {
+      "signal_id": "E1_NOISE_10DB",
+      "experiment": "Experiment 1",
+      "condition": "Noise contamination",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_snr_db": 10
+      },
+      "measured_snr_db": 9.999999999999998
+    },
+    {
+      "signal_id": "E1_NOISE_5DB",
+      "experiment": "Experiment 1",
+      "condition": "Noise contamination",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_snr_db": 5
+      },
+      "measured_snr_db": 4.999999999999999
+    },
+    {
+      "signal_id": "E1_NOISE_0DB",
+      "experiment": "Experiment 1",
+      "condition": "Noise contamination",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_snr_db": 0
+      },
+      "measured_snr_db": 0.0
+    },
+    {
+      "signal_id": "E2_BASELINE",
+      "experiment": "Experiment 2",
+      "condition": "Stable periodic signal",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "input_f0_hz": 150.0
+      },
+      "target_jitter_cv": 0.0,
+      "actual_jitter_cv": 0.0,
+      "target_shimmer_cv": 0.0,
+      "actual_shimmer_cv": 0.0,
+      "cycle_count": 450
+    },
+    {
+      "signal_id": "E2_JITTER_0.005",
+      "experiment": "Experiment 2",
+      "condition": "Period perturbation",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_jitter_cv": 0.005
+      },
+      "target_jitter_cv": 0.005,
+      "actual_jitter_cv": 0.004992241929517366,
+      "target_shimmer_cv": 0.0,
+      "actual_shimmer_cv": 0.0,
+      "cycle_count": 450
+    },
+    {
+      "signal_id": "E2_JITTER_0.010",
+      "experiment": "Experiment 2",
+      "condition": "Period perturbation",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_jitter_cv": 0.01
+      },
+      "target_jitter_cv": 0.01,
+      "actual_jitter_cv": 0.010339004829119258,
+      "target_shimmer_cv": 0.0,
+      "actual_shimmer_cv": 0.0,
+      "cycle_count": 450
+    },
+    {
+      "signal_id": "E2_JITTER_0.020",
+      "experiment": "Experiment 2",
+      "condition": "Period perturbation",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_jitter_cv": 0.02
+      },
+      "target_jitter_cv": 0.02,
+      "actual_jitter_cv": 0.020031040837565593,
+      "target_shimmer_cv": 0.0,
+      "actual_shimmer_cv": 0.0,
+      "cycle_count": 450
+    },
+    {
+      "signal_id": "E2_SHIMMER_0.02",
+      "experiment": "Experiment 2",
+      "condition": "Amplitude perturbation",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_shimmer_cv": 0.02
+      },
+      "target_jitter_cv": 0.0,
+      "actual_jitter_cv": 0.0,
+      "target_shimmer_cv": 0.02,
+      "actual_shimmer_cv": 0.021465361800588088,
+      "cycle_count": 450
+    },
+    {
+      "signal_id": "E2_SHIMMER_0.05",
+      "experiment": "Experiment 2",
+      "condition": "Amplitude perturbation",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_shimmer_cv": 0.05
+      },
+      "target_jitter_cv": 0.0,
+      "actual_jitter_cv": 0.0,
+      "target_shimmer_cv": 0.05,
+      "actual_shimmer_cv": 0.0469696095926833,
+      "cycle_count": 450
+    },
+    {
+      "signal_id": "E2_SHIMMER_0.10",
+      "experiment": "Experiment 2",
+      "condition": "Amplitude perturbation",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_shimmer_cv": 0.1
+      },
+      "target_jitter_cv": 0.0,
+      "actual_jitter_cv": 0.0,
+      "target_shimmer_cv": 0.1,
+      "actual_shimmer_cv": 0.09821146607108526,
+      "cycle_count": 450
+    },
+    {
+      "signal_id": "E2_COMBINED",
+      "experiment": "Experiment 2",
+      "condition": "Combined perturbation",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "target_jitter_cv": 0.01,
+        "target_shimmer_cv": 0.05
+      },
+      "target_jitter_cv": 0.01,
+      "actual_jitter_cv": 0.010010481730619447,
+      "target_shimmer_cv": 0.05,
+      "actual_shimmer_cv": 0.050937990388844626,
+      "cycle_count": 450
+    },
+    {
+      "signal_id": "E2_AMPLITUDE_1.0",
+      "experiment": "Experiment 2",
+      "condition": "Recording amplitude",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "amplitude_scale": 1.0
+      }
+    },
+    {
+      "signal_id": "E2_AMPLITUDE_0.1",
+      "experiment": "Experiment 2",
+      "condition": "Recording amplitude",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "amplitude_scale": 0.1
+      }
+    },
+    {
+      "signal_id": "E2_AMPLITUDE_0.01",
+      "experiment": "Experiment 2",
+      "condition": "Recording amplitude",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        48000
+      ],
+      "parameters": {
+        "amplitude_scale": 0.01
+      }
+    },
+    {
+      "signal_id": "E2_SHORT",
+      "experiment": "Experiment 2",
+      "condition": "Short recording",
+      "sample_rate": 16000,
+      "sample_count": 800,
+      "duration_seconds": 0.05,
+      "shape": [
+        800
+      ],
+      "parameters": {
+        "duration_seconds": 0.05
+      }
+    },
+    {
+      "signal_id": "E2_STEREO",
+      "experiment": "Experiment 2",
+      "condition": "Stereo recording",
+      "sample_rate": 16000,
+      "sample_count": 48000,
+      "duration_seconds": 3.0,
+      "shape": [
+        2,
+        48000
+      ],
+      "parameters": {
+        "channel_1_f0_hz": 150,
+        "channel_2_f0_hz": 200
+      }
+    }
+  ]
+}

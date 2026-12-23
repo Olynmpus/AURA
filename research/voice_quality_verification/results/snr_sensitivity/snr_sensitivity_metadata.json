@@ -1,0 +1,30 @@
+{
+  "stage": "stimulus_generation_only",
+  "aura_pipeline_executed": false,
+  "reference_archive": "research/voice_quality_verification/results/synthetic_signals.npz",
+  "reference_key": "E1_NOISE_CLEAN",
+  "sample_rate_hz": 16000,
+  "duration_seconds": 3.0,
+  "snr_definition": "10*log10(mean(clean^2)/mean(added_noise^2))",
+  "noise_type": "independent zero-mean Gaussian white noise",
+  "target_snr_db": [
+    30,
+    25,
+    20,
+    15,
+    12,
+    10,
+    8,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "replicates_per_snr": 10,
+  "seed_base": 20261224,
+  "signal_count": 141,
+  "warning": "These are stimuli, not AURA results. No feature extraction or sensitivity threshold has been calculated by this stage."
+}
