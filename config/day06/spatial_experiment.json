@@ -1,0 +1,21 @@
+{
+  "experiment_id": "AURA-DAY06-HRIR-001",
+  "sample_rate_hz": 16000,
+  "duration_seconds_input": 4.0,
+  "snr_levels_db": [18, 12, 6, 3, 0, -3, -6, -8, -14],
+  "speech_azimuths_aura_deg": [-60, -30, 0, 30, 60],
+  "noise_azimuths_aura_deg": [-60, -30, 0, 30, 60],
+  "spatial_profile_primary": "D1",
+  "spatial_profile_sensitivity": "H10",
+  "hrir_source_sample_rate_hz": 48000,
+  "hrir_target_sample_rate_hz": 16000,
+  "hrir_elevation_deg": 0,
+  "hrir_lookup": "exact_measurement_only_no_interpolation",
+  "aura_azimuth_convention": "negative_left_positive_right",
+  "sofa_azimuth_conversion": "sofa_azimuth_deg = (-aura_azimuth_deg) modulo 360",
+  "receiver_order": ["left", "right"],
+  "convolution_mode": "full",
+  "ear_specific_hrir_normalisation": false,
+  "hrir_peak_alignment": false,
+  "day01_unchanged": true
+}

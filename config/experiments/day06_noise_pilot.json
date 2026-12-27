@@ -1,0 +1,36 @@
+{
+  "experiment_id": "AURA-DAY06-NOISE-PILOT-001",
+  "sample_rate_hz": 16000,
+  "scene_duration_seconds": 4.0,
+  "snr_db": [-6, 0, 6],
+  "speech_azimuth_deg": [0],
+  "noise_relative_azimuth_deg": [0, -60, 60],
+  "speech_utterance_count": 5,
+  "independent_noise_segments_per_condition": 2,
+  "noise_categories": [
+    "domestic", "office", "public", "transport", "street", "nature",
+    "speech_interference", "synthetic_reference"
+  ],
+  "arms": {
+    "controlled_mono_noise_hrir_rendered": {
+      "enabled": true,
+      "spatial_method": "measured_hrir",
+      "source_direction_is_controlled": true
+    },
+    "recorded_binaural_ambience": {
+      "enabled": true,
+      "source_direction_is_controlled": false,
+      "preserve_original_channels": true
+    }
+  },
+  "data_split_policy": {
+    "group_by_noise_recording": true,
+    "group_by_speech_utterance": true,
+    "keep_noise_segments_from_same_recording_in_one_split": true
+  },
+  "notes": [
+    "Recorded binaural ambience must not be assigned a single source azimuth unless independently justified.",
+    "DEMAND files are individual microphone channels; microphone geometry/order must be verified from the original documentation before array-aware processing.",
+    "This configuration is a pilot design and does not itself generate a factorial dataset."
+  ]
+}

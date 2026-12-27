@@ -1,0 +1,33 @@
+{
+  "experiment_id": "AURA_DAY06_CONTROLLED_BINAURAL",
+  "status": "design_locked_pending_stimulus_generation",
+  "sample_rate_hz": 16000,
+  "duration_seconds": 4.0,
+  "snr_db": [18, 12, 6, 3, 0, -3, -6, -8, -14],
+  "speech_azimuths_aura_deg": [-60, -30, 0, 30, 60],
+  "noise_azimuths_aura_deg": [-60, -30, 0, 30, 60],
+  "ordered_spatial_combinations": 25,
+  "hrir_profiles": ["D1", "H10"],
+  "demand_reference_channels": [6, 11],
+  "demand_environments": [
+    "DKITCHEN", "DWASHING", "NFIELD", "OHALLWAY", "OMEETING",
+    "OOFFICE", "PCAFETER", "PRESTO", "PSTATION", "STRAFFIC", "TBUS"
+  ],
+  "spatial_rendering_policy": {
+    "mono_demand_source": "render as one virtual source through selected HRIR",
+    "native_demand_array": "retain channels separately; not binaural; do not infer source azimuth from one channel",
+    "sadie_azimuth_conversion": "sadie_azimuth_deg = (-aura_azimuth_deg) % 360",
+    "receiver_order": {"0": "left", "1": "right"},
+    "snr_scaling": "one common noise gain applied after binaural rendering",
+    "independent_ear_normalisation": false
+  },
+  "pilot_noise_bank": {
+    "segments_per_recording": 5,
+    "segment_duration_seconds": 4.0,
+    "edge_margin_seconds": 10.0,
+    "segment_start_policy": "evenly spaced across the recording within edge margins",
+    "waveform_normalisation": false,
+    "snr_scaling": false,
+    "spatial_rendering": false
+  }
+}

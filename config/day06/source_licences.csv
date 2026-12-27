@@ -1,0 +1,6 @@
+dataset,record,licence,source_url,usage_note
+DEMAND,DEMAND environmental recordings,CC BY-SA 3.0,https://zenodo.org/records/1227121,Retain attribution and share-alike obligations; verify current record terms before redistribution.
+SADIE_II,SADIE II HRIR database,Apache-2.0,https://www.york.ac.uk/sadie-project/database.html,Retain copyright and licence notices with redistributed derived materials.
+WHAM,WHAM noise dataset,CC BY-NC 4.0,https://wham.whisper.ai/,Non-commercial restriction; not included in this Day 06 DEMAND pilot bank.
+MUSAN,MUSAN corpus,CC BY 4.0,https://www.openslr.org/17/,Not included in this Day 06 DEMAND pilot bank.
+FSD50K,FSD50K,Per-recording licence,https://zenodo.org/records/4060432,Audit each recording licence before including a clip; not included in this pilot bank.

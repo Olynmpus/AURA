@@ -1,0 +1,6 @@
+dataset,licence_id,licence_status,source_url,attribution,usage_note
+WHAM,CC-BY-NC-4.0,verified_noncommercial,https://wham.whisper.ai/,Wichern et al. (2019),Non-commercial use only; do not use in commercial products or consulting outputs without separate permission.
+DEMAND,CC-BY-SA-3.0-PROVISIONAL,verify_metadata_conflict,https://zenodo.org/records/1227121,Thiemann et al. (2013),Dataset description states CC BY-SA 3.0 while Zenodo rights metadata currently displays CC BY 4.0; apply stricter CC BY-SA terms pending clarification.
+MUSAN,CC-BY-4.0,verified,https://www.openslr.org/17/,Snyder et al. (2015),Attribution required; corpus archive is approximately 10.3 GiB.
+SADIE_II,APACHE-2.0,verified_by_official_database_page,https://www.york.ac.uk/sadie-project/database.html,University of York AudioLab; cite Kearney et al. (2018),Retain licence and citation files with downloaded HRIR/BRIR data.
+FSD50K,PER_FILE_CC,per_recording_review_required,https://zenodo.org/records/4060432,FSD50K contributors,Do not ingest until each clip licence is parsed and checked for required use.
