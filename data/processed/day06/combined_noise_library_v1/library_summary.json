@@ -1,0 +1,21 @@
+{
+  "project": "AURA Day 06",
+  "library": "combined_noise_library_v1",
+  "sample_rate_hz": 16000,
+  "clip_duration_s": 4.0,
+  "random_seed_for_wham_crop_positions": 20261227,
+  "total_samples": 147,
+  "samples_by_dataset": {
+    "DEMAND": 110,
+    "WHAM": 37
+  },
+  "samples_by_recording_modality": {
+    "mono_environmental_recording": 110,
+    "native_binaural_stereo_recording": 37
+  },
+  "demand_handling": "Original mono four-second WAVs copied unchanged; retain mono until SADIE spatial rendering.",
+  "wham_handling": "One seeded four-second crop per selected recording; native stereo L/R preserved; no HRIR rendering or independent channel gain.",
+  "source_audio_modified": false,
+  "manifest": "data/processed/day06/combined_noise_library_v1/combined_noise_manifest.csv",
+  "important_note": "This is a combined, labelled source library, not a claim that DEMAND and WHAM are acoustically interchangeable or statistically balanced."
+}

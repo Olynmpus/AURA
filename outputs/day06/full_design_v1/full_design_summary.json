@@ -1,0 +1,49 @@
+{
+  "project": "AURA Day 06",
+  "design": "full_noise_library_v1",
+  "design_only_no_audio_generated": true,
+  "speech_utterance_id": "1272-135031-0011",
+  "speaker_id": "1272",
+  "speech_duration_s": 3.18,
+  "speech_padding_s": 0.82,
+  "noise_library_samples": 147,
+  "samples_by_dataset": {
+    "DEMAND": 110,
+    "WHAM": 37
+  },
+  "speech_azimuths_deg": [
+    -60,
+    -30,
+    0,
+    30,
+    60
+  ],
+  "demand_noise_azimuths_deg": [
+    -60,
+    -30,
+    0,
+    30,
+    60
+  ],
+  "wham_noise_azimuth": null,
+  "target_active_speech_snr_db": [
+    18,
+    12,
+    6,
+    3,
+    0,
+    -3,
+    -6,
+    -8,
+    -14
+  ],
+  "hrir_profile": "D1",
+  "hrir_radius_m": 1.2,
+  "conditions_per_speech_utterance": 26415,
+  "demand_conditions": 24750,
+  "wham_conditions": 1665,
+  "manifest": "full_condition_manifest.csv",
+  "audio_generated": false,
+  "estimated_float_wav_audio_bytes_only": 13525642260,
+  "method_note": "This is a condition manifest for one speech utterance. Additional utterances multiply the condition count; do not treat repeated clips from the same source recording as independent noise sources for data splitting."
+}

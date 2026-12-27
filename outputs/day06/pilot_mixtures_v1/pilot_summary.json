@@ -1,0 +1,78 @@
+{
+  "project": "AURA Day 06",
+  "pilot": "pilot_mixtures_v1",
+  "seed": 20261227,
+  "sample_rate_hz": 16000,
+  "duration_s": 4.0,
+  "num_samples_per_clip": 64000,
+  "speech_utterance_id": "1272-135031-0011",
+  "speaker_id": "1272",
+  "speech_original_duration_s": 3.18,
+  "speech_padding_s": 0.82,
+  "speech_padding_method": "right-pad with silence; no time stretching or looping",
+  "speech_azimuths_deg": [
+    -60,
+    -30,
+    0,
+    30,
+    60
+  ],
+  "demand_noise_azimuths_deg": [
+    -60,
+    -30,
+    0,
+    30,
+    60
+  ],
+  "wham_noise_azimuth": null,
+  "target_snrs_db": [
+    -6.0,
+    0.0,
+    6.0
+  ],
+  "hrir_profile": "D1",
+  "hrir_radius_m": 1.2,
+  "active_speech_method": "20 ms frame RMS threshold at -40.0 dB relative to peak frame RMS; operational pilot measure, not standards-certified VAD",
+  "total_mixtures": 450,
+  "mixtures_by_dataset": {
+    "DEMAND": 375,
+    "WHAM": 75
+  },
+  "selected_noise_samples": 10,
+  "selected_demand_environments": [
+    "DKITCHEN",
+    "NFIELD",
+    "OHALLWAY",
+    "OOFFICE",
+    "PSTATION"
+  ],
+  "selected_wham_samples": 5,
+  "audio_format": "WAV FLOAT (32-bit); unclipped mixtures are retained even if peak exceeds unity",
+  "noise_handling": {
+    "DEMAND": "Mono sources independently rendered to binaural with SADIE D1 HRIR for each noise azimuth.",
+    "WHAM": "Native stereo L/R retained; a single common gain is applied to both channels; no HRIR and no noise azimuth."
+  },
+  "snr_target_definition": "Average binaural SNR over the complete four-second clip, including speech padding.",
+  "active_speech_snr_definition": "SNR computed only over 20 ms frames active under the documented -40 dB relative RMS threshold.",
+  "mixture_count_by_design": {
+    "DEMAND": 375,
+    "WHAM": 75
+  },
+  "validation": {
+    "all_mixtures_readable": true,
+    "all_mixtures_stereo": true,
+    "all_mixtures_16khz": true,
+    "all_mixtures_four_seconds": true,
+    "all_samples_finite": true,
+    "target_binaural_snr_tolerance_db": 0.02,
+    "all_target_snr_checks_passed": true,
+    "source_audio_modified": false,
+    "day01_outputs_modified": false,
+    "model_checkpoints_modified": false
+  },
+  "files": {
+    "manifest": "pilot_manifest.csv",
+    "selection": "pilot_selection.csv",
+    "audio_root": "audio/"
+  }
+}
